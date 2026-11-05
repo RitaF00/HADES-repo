@@ -1,5 +1,5 @@
 """Per-run Am fits and O60 = N60 / (N99 + N103).
-Run on NERSC: pixi run python script_O60_pygama_QC_counting_DLF_yaml_sigma.py
+Run on NERSC: pixi run python script_O60_counting_corretto.py
 N60 is the Gaussian area only; the fitted left tail is saved separately.
 Modern pygama least-squares fits use QC-selected unweighted counts.
 Adaptation of legacy model; NOT an exact reproduction of legacy gauss_cdf.
@@ -20,7 +20,7 @@ import lh5
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plti
 from pygama.math import binned_fitting as pgb
 from pygama.math import distributions as pgf
 from scipy.stats import chi2
@@ -262,7 +262,7 @@ def step_primitive(x, mu, sigma):
 resolution_measure = "am_HS1_lat_dlt"
 resolution_energy_parameter = "cuspEmax_ctc_cal"
 resolution_cache = {}
-counting_nsigma60 = 3.0
+counting_nsigma60 = 3.5
 counting_nsigma100 = 3.0
 
 
@@ -312,17 +312,23 @@ def extract_sigma(energy_keV, resolution):
 
 
 def counting_window(bins, low, high):
-    """Include every bin intersecting the requested interval; use actual edges."""
-    tol = 1e-9
-    mask = (bins[:-1] < high - tol) & (bins[1:] > low + tol)
+    """Select bins by their centers; use their actual outer edges and widths."""
+    bins = np.asarray(bins, dtype=float)
+    if (bins.ndim != 1 or bins.size < 2
+            or not np.isfinite(bins).all() or np.any(np.diff(bins) <= 0)
+            or not np.isfinite([low, high]).all() or low >= high):
+        raise ValueError("Invalid counting window or histogram edges")
+    centers = (bins[:-1] + bins[1:]) * 0.5
+    mask = (centers >= low) & (centers <= high)
     indices = np.flatnonzero(mask)
     if not indices.size or low < bins[0] or high > bins[-1]:
-        raise ValueError(f"Window outside histogram: {low}, {high}")
+        raise ValueError(f"Window outside histogram or empty: {low}, {high}")
     return mask, {
         "requested_range_keV": [float(low), float(high)],
         "actual_range_keV": [float(bins[indices[0]]), float(bins[indices[-1]+1])],
         "width_keV": float(np.diff(bins)[mask].sum()),
         "n_bins": int(mask.sum()),
+        "bin_selection": "low <= bin center <= high",
     }
 
 

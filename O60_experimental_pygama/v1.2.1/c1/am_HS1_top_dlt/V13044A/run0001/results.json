@@ -13,7 +13,7 @@
         "N60": 0.2974712865797371
       },
       "sigma_source": "detector YAML eres_quadratic",
-      "n_sigma": 3.0,
+      "n_sigma": 3.5,
       "windows": {
         "left": {
           "requested_range_keV": [
@@ -26,6 +26,7 @@
           ],
           "width_keV": 1.0,
           "n_bins": 10,
+          "bin_selection": "low <= bin center <= high",
           "counts": 55028.0
         },
         "right": {
@@ -39,32 +40,34 @@
           ],
           "width_keV": 1.0,
           "n_bins": 10,
+          "bin_selection": "low <= bin center <= high",
           "counts": 11641.0
         },
         "N60": {
           "requested_range_keV": [
-            58.607586140260786,
-            60.392413859739214
+            58.45885049697092,
+            60.54114950302908
           ],
           "actual_range_keV": [
-            58.6,
-            60.400000000000006
+            58.5,
+            60.5
           ],
-          "width_keV": 1.8000000000000043,
-          "n_bins": 18,
+          "width_keV": 2.0,
+          "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
           "energy_keV": 59.5,
           "sigma_keV": 0.2974712865797371,
-          "counts": 1315371.0
+          "counts": 1327698.0
         }
       },
       "background_density_counts_per_keV": 33334.5,
       "peaks": {
         "N60": {
-          "value": 1255368.9,
-          "error": 1170.2020722934992,
-          "gross_counts": 1315371.0,
-          "background_counts": 60002.100000000144,
-          "background_scale": 0.9000000000000021
+          "value": 1261029.0,
+          "error": 1180.8331804281247,
+          "gross_counts": 1327698.0,
+          "background_counts": 66669.0,
+          "background_scale": 1.0
         }
       },
       "peak_order": [
@@ -72,12 +75,12 @@
       ],
       "covariance": [
         [
-          1369372.8900000001
+          1394367.0
         ]
       ],
       "sum": {
-        "value": 1255368.9,
-        "error": 1170.2020722934992
+        "value": 1261029.0,
+        "error": 1180.8331804281247
       },
       "assumption": "Locally constant continuum; independent Poisson bins; fixed windows",
       "gaussian_acceptance_corrected": false,
@@ -118,6 +121,7 @@
           ],
           "width_keV": 2.0,
           "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
           "counts": 43846.0
         },
         "right": {
@@ -131,6 +135,7 @@
           ],
           "width_keV": 2.0,
           "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
           "counts": 42095.0
         },
         "N99": {
@@ -144,6 +149,7 @@
           ],
           "width_keV": 2.0,
           "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
           "energy_keV": 99.0,
           "sigma_keV": 0.31861838364846407,
           "counts": 64919.0
@@ -159,6 +165,7 @@
           ],
           "width_keV": 2.0,
           "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
           "energy_keV": 103.0,
           "sigma_keV": 0.3206827957178021,
           "counts": 70683.0
@@ -220,8 +227,8 @@
       }
     },
     "ratio": {
-      "value": 25.278768047361105,
-      "error": 0.2407463921430268,
+      "value": 25.39274279615795,
+      "error": 0.2418424270153588,
       "definition": "N60 / (N99 + N103)",
       "uncertainty_method": "Poisson delta method; shared-sideband covariance included; fixed windows",
       "denominator": 49661.0,
@@ -644,8 +651,8 @@
     "uncertainty_note": "Resolution parameters and window boundaries treated as fixed"
   },
   "ratio_counting": {
-    "value": 25.278768047361105,
-    "error": 0.2407463921430268,
+    "value": 25.39274279615795,
+    "error": 0.2418424270153588,
     "definition": "N60 / (N99 + N103)",
     "uncertainty_method": "Poisson delta method; shared-sideband covariance included; fixed windows",
     "denominator": 49661.0,
@@ -721,12 +728,12 @@
       "error": 511.1320768646789
     },
     "N60_net": {
-      "value": 1255368.9,
-      "error": 1170.2020722934992
+      "value": 1261029.0,
+      "error": 1180.8331804281247
     },
     "ratio": {
-      "value": 0.06115174591309376,
-      "error": 0.0004111278044617571
+      "value": 0.06087726769170257,
+      "error": 0.0004093183902860667
     },
     "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
     "check_counts": false

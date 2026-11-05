@@ -57,7 +57,7 @@ detectors = [
 
 
 
-fit_range60 = (56.0, 62.0)
+fit_range60 = (51.0, 62.0)
 fit_range100 = (95.0, 107.0)
 histogram_bins = np.linspace(0, 3500, 35001)
 dpi = 300
@@ -66,7 +66,9 @@ spectrum_dir = base_dir / "raw_energy_spectrum"
 output_dir = base_dir / "O60_experimental_pygama" / version / campaign / measure
 hit_root = (Path("/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref")
             / version / "generated/tier/hit")
-names60 = ["N60", "mu60", "sigma60", "N60_tail", "tau60", "B60", "S60"]
+names60 = ["N60", "mu60", "sigma60", "N60_tail", "tau60", "B60", "S60",
+           "N57", "mu57", "sigma57", "N53", "mu53", "sigma53"]
+QC_SELECTION = "~is_discharge & ((is_positive_polarity_candidate == 127) | (is_positive_polarity_candidate == 63))"
 names100 = ["N99", "mu99", "sigma99", "N103", "mu103", "sigma103",
             "N101", "mu101", "sigma101", "B100", "S100"]
 
@@ -89,9 +91,12 @@ def load_histogram(detector, run):
                 bins = np.asarray(
                     spectrum["bins"], dtype=float
                 ).copy()
+                saved_qc = (str(spectrum["qc_selection"].item())
+                            if "qc_selection" in spectrum.files else None)
 
             valid = (
-                counts.ndim == 1
+                saved_qc == QC_SELECTION
+                and counts.ndim == 1
                 and bins.ndim == 1
                 and counts.size == histogram_bins.size - 1
                 and bins.shape == histogram_bins.shape
@@ -165,9 +170,8 @@ def load_histogram(detector, run):
         hit = lh5.read("hit", str(filename))
         energy = np.asarray(hit["cuspEmax_ctc_cal"].nda, dtype=float)
         is_discharge = np.asarray(hit["is_discharge"].nda, dtype=bool)
-        is_positive = np.asarray(
-            hit["is_positive_polarity_candidate"].nda, dtype=bool
-        )
+        positive_bits = np.asarray(hit["is_positive_polarity_candidate"].nda)
+        is_positive = (positive_bits == 127) | (positive_bits == 63)
         if (energy.ndim != 1
                 or is_discharge.shape != energy.shape
                 or is_positive.shape != energy.shape):
@@ -180,7 +184,7 @@ def load_histogram(detector, run):
         counts += partial_counts
         counts_clean += partial_clean
         print(f"  QC selected: {mask.sum():,}/{energy.size:,}", flush=True)
-        del hit, energy, is_discharge, is_positive, finite, mask
+        del hit, energy, is_discharge, positive_bits, is_positive, finite, mask
         del partial_counts, partial_clean
 
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -192,7 +196,7 @@ def load_histogram(detector, run):
                 stream,
                 counts=counts,
                 counts_clean=counts_clean,
-                qc_selection="finite energy & ~is_discharge & is_positive_polarity_candidate",
+                qc_selection=QC_SELECTION,
                 bins=histogram_bins,
             )
 
@@ -237,7 +241,7 @@ def step_primitive(x, mu, sigma):
 resolution_measure = "am_HS1_lat_dlt"
 resolution_energy_parameter = "cuspEmax_ctc_cal"
 resolution_cache = {}
-counting_nsigma60 = 3.0
+counting_nsigma60 = 3.5
 counting_nsigma100 = 3.0
 
 
@@ -287,17 +291,24 @@ def extract_sigma(energy_keV, resolution):
 
 
 def counting_window(bins, low, high):
-    """Include every bin intersecting the requested interval; use actual edges."""
-    tol = 1e-9
-    mask = (bins[:-1] < high - tol) & (bins[1:] > low + tol)
+    """Select bin centers in [low, high]; use actual selected bin widths."""
+    bins = np.asarray(bins, dtype=float)
+    if (bins.ndim != 1 or bins.size < 2
+            or not np.isfinite(bins).all()
+            or np.any(np.diff(bins) <= 0)
+            or not np.isfinite([low, high]).all() or low >= high):
+        raise ValueError("Invalid counting window or histogram edges")
+    centers = (bins[:-1] + bins[1:]) * 0.5
+    mask = (centers >= low) & (centers <= high)
     indices = np.flatnonzero(mask)
     if not indices.size or low < bins[0] or high > bins[-1]:
-        raise ValueError(f"Window outside histogram: {low}, {high}")
+        raise ValueError(f"Window outside histogram or without bins: {low}, {high}")
     return mask, {
         "requested_range_keV": [float(low), float(high)],
         "actual_range_keV": [float(bins[indices[0]]), float(bins[indices[-1]+1])],
         "width_keV": float(np.diff(bins)[mask].sum()),
         "n_bins": int(mask.sum()),
+        "bin_selection": "low <= bin center <= high",
     }
 
 
@@ -442,9 +453,11 @@ def step_density(x, mu, sigma, height, xlo, xhi):
 
 
 def density60(x, p, xlo, xhi):
-    n, mu, sigma, nt, tau, background, step = p
+    n, mu, sigma, nt, tau, background, step, n57, m57, s57, n53, m53, s53 = p
     out = {
         "gaussian": n * pgf.gaussian.get_pdf(x, mu, sigma),
+        "gaussian_57": n57 * pgf.gaussian.get_pdf(x, m57, s57),
+        "gaussian_53": n53 * pgf.gaussian.get_pdf(x, m53, s53),
         # Positive tau in pygama.exgauss gives the LOW-energy tail.
         "tail": nt * pgf.exgauss.get_pdf(x, mu, sigma, tau),
         "continuum": background + step_density(x, mu, sigma, step, xlo, xhi),
@@ -498,13 +511,20 @@ def fit_region_pygama(counts, bins, region):
     if region == "60":
         names = names60
         density = density60
-        p0 = [area_guess(59.5, .3), 59.5, .3,
-              area_guess(59.5, .3)*.1, 1., background, background*.5]
+        p0 = [area_guess(59.45, .3), 59.45, .3,
+              area_guess(59.45, .3)*.1, 1., background, background*.5,
+              area_guess(57., .3), 57., .3,
+              area_guess(53., .3), 53., .3]
         limits = [(0., None), (58.8, 60.3), (.02, 1.5),
-                  (0., None), (.02, 10.), (0., None), (0., None)]
-        def model(x, N60, mu60, sigma60, N60_tail, tau60, B60, S60):
-            return width*density60(x, (N60, mu60, sigma60, N60_tail, tau60, B60, S60), xlo, xhi)["total"]
-        sigma_indices = {"60": 2}
+                  (0., None), (.02, 10.), (0., None), (0., None),
+                  (0., None), (56.5, 57.5), (.02, 1.5),
+                  (0., None), (52.5, 53.5), (.02, 1.5)]
+        def model(x, N60, mu60, sigma60, N60_tail, tau60, B60, S60,
+                  N57, mu57, sigma57, N53, mu53, sigma53):
+            return width*density60(
+                x, (N60, mu60, sigma60, N60_tail, tau60, B60, S60,
+                    N57, mu57, sigma57, N53, mu53, sigma53), xlo, xhi)["total"]
+        sigma_indices = {"60": 2, "57": 9, "53": 12}
     else:
         names = names100
         density = density100
@@ -660,6 +680,7 @@ def plot_two_regions(results, detector, run, meta, ratio):
     # Exactly two subplots, one for each energy window.
     fig, axes = plt.subplots(1, 2, figsize=(10, 3), layout="constrained", dpi=dpi)
     colors = {"total": "darkorange", "gaussian": "crimson", "tail": "green",
+              "gaussian_57": "purple", "gaussian_53": "teal",
               "continuum": "gray", "gaussian_99": "crimson", "gaussian_101": "deepskyblue",
               "gaussian_103": "green", "step_99": "purple", "step_103": "brown", "background": "gray"}
     for ax, (region, result) in zip(axes, results.items()):
@@ -835,7 +856,7 @@ def main():
             record = dict(detector=detector, run=run, version=version,
                           campaign=campaign, measurement=measure, errors=[],
                           qc_applied=True,
-                          qc_selection="finite energy & ~is_discharge & is_positive_polarity_candidate")
+                          qc_selection=QC_SELECTION)
             fits = {"60": None, "100": None}
             counts, bins = None, None
             record["counting_method"] = None
