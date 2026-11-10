@@ -1,0 +1,742 @@
+{
+  "detector": "V10784A",
+  "run": "run0015",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measurement": "am_HS1_top_dlt",
+  "errors": [],
+  "qc_applied": true,
+  "qc_selection": "~is_discharge & (is_valid_cal == 1) & isfinite(energy)",
+  "counting_method": {
+    "60": {
+      "sigma_keV": {
+        "N60": 0.29417212607322407
+      },
+      "sigma_source": "detector YAML eres_quadratic",
+      "n_sigma": 3.5,
+      "windows": {
+        "left": {
+          "requested_range_keV": [
+            56.5,
+            57.5
+          ],
+          "actual_range_keV": [
+            56.5,
+            57.5
+          ],
+          "width_keV": 1.0,
+          "n_bins": 10,
+          "bin_selection": "low <= bin center <= high",
+          "counts": 34588.0
+        },
+        "right": {
+          "requested_range_keV": [
+            61.5,
+            62.5
+          ],
+          "actual_range_keV": [
+            61.5,
+            62.5
+          ],
+          "width_keV": 1.0,
+          "n_bins": 10,
+          "bin_selection": "low <= bin center <= high",
+          "counts": 11049.0
+        },
+        "N60": {
+          "requested_range_keV": [
+            58.47039755874371,
+            60.52960244125629
+          ],
+          "actual_range_keV": [
+            58.5,
+            60.5
+          ],
+          "width_keV": 2.0,
+          "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
+          "energy_keV": 59.5,
+          "sigma_keV": 0.29417212607322407,
+          "counts": 1123020.0
+        }
+      },
+      "background_density_counts_per_keV": 22818.5,
+      "peaks": {
+        "N60": {
+          "value": 1077383.0,
+          "error": 1081.044402418328,
+          "gross_counts": 1123020.0,
+          "background_counts": 45637.0,
+          "background_scale": 1.0
+        }
+      },
+      "peak_order": [
+        "N60"
+      ],
+      "covariance": [
+        [
+          1168657.0
+        ]
+      ],
+      "sum": {
+        "value": 1077383.0,
+        "error": 1081.044402418328
+      },
+      "assumption": "Locally constant continuum; independent Poisson bins; fixed windows",
+      "gaussian_acceptance_corrected": false,
+      "resolution_metadata": {
+        "file": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml",
+        "available_files": [
+          "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml"
+        ],
+        "file_selection": "first file in sorted order",
+        "measurement": "am_HS1_lat_dlt",
+        "energy_parameter": "cuspEmax_ctc_cal",
+        "parameters": {
+          "a": 0.3707061898134666,
+          "b": 0.0018342564277353645,
+          "c": 2.63393454094955e-08
+        },
+        "fwhm_to_sigma": 2.355,
+        "expression": "sqrt(a + b*E + c*E**2) / 2.355",
+        "uncertainty_note": "Resolution parameters and window boundaries treated as fixed"
+      }
+    },
+    "100": {
+      "sigma_keV": {
+        "N99": 0.3156437041131258,
+        "N103": 0.3177384450222016
+      },
+      "sigma_source": "detector YAML eres_quadratic",
+      "n_sigma": 3.0,
+      "windows": {
+        "left": {
+          "requested_range_keV": [
+            94.0,
+            96.0
+          ],
+          "actual_range_keV": [
+            94.0,
+            96.0
+          ],
+          "width_keV": 2.0,
+          "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
+          "counts": 37051.0
+        },
+        "right": {
+          "requested_range_keV": [
+            105.0,
+            107.0
+          ],
+          "actual_range_keV": [
+            105.0,
+            107.0
+          ],
+          "width_keV": 2.0,
+          "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
+          "counts": 35594.0
+        },
+        "N99": {
+          "requested_range_keV": [
+            98.05306888766063,
+            99.94693111233937
+          ],
+          "actual_range_keV": [
+            98.10000000000001,
+            99.9
+          ],
+          "width_keV": 1.7999999999999972,
+          "n_bins": 18,
+          "bin_selection": "low <= bin center <= high",
+          "energy_keV": 99.0,
+          "sigma_keV": 0.3156437041131258,
+          "counts": 51851.0
+        },
+        "N103": {
+          "requested_range_keV": [
+            102.0467846649334,
+            103.9532153350666
+          ],
+          "actual_range_keV": [
+            102.0,
+            104.0
+          ],
+          "width_keV": 2.0,
+          "n_bins": 20,
+          "bin_selection": "low <= bin center <= high",
+          "energy_keV": 103.0,
+          "sigma_keV": 0.3177384450222016,
+          "counts": 59073.0
+        }
+      },
+      "background_density_counts_per_keV": 18161.25,
+      "peaks": {
+        "N99": {
+          "value": 19160.75000000005,
+          "error": 257.9953730205252,
+          "gross_counts": 51851.0,
+          "background_counts": 32690.24999999995,
+          "background_scale": 0.4499999999999993
+        },
+        "N103": {
+          "value": 22750.5,
+          "error": 277.9105071781202,
+          "gross_counts": 59073.0,
+          "background_counts": 36322.5,
+          "background_scale": 0.5
+        }
+      },
+      "peak_order": [
+        "N99",
+        "N103"
+      ],
+      "covariance": [
+        [
+          66561.61249999994,
+          16345.124999999975
+        ],
+        [
+          16345.124999999975,
+          77234.25
+        ]
+      ],
+      "sum": {
+        "value": 41911.25000000005,
+        "error": 420.1025023729327
+      },
+      "assumption": "Locally constant continuum; independent Poisson bins; fixed windows",
+      "gaussian_acceptance_corrected": false,
+      "resolution_metadata": {
+        "file": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml",
+        "available_files": [
+          "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml"
+        ],
+        "file_selection": "first file in sorted order",
+        "measurement": "am_HS1_lat_dlt",
+        "energy_parameter": "cuspEmax_ctc_cal",
+        "parameters": {
+          "a": 0.3707061898134666,
+          "b": 0.0018342564277353645,
+          "c": 2.63393454094955e-08
+        },
+        "fwhm_to_sigma": 2.355,
+        "expression": "sqrt(a + b*E + c*E**2) / 2.355",
+        "uncertainty_note": "Resolution parameters and window boundaries treated as fixed"
+      }
+    },
+    "ratio": {
+      "value": 25.706296042232065,
+      "error": 0.25895797716364904,
+      "definition": "N60 / (N99 + N103)",
+      "uncertainty_method": "Poisson delta method; shared-sideband covariance included; fixed windows",
+      "denominator": 41911.25000000005,
+      "denominator_error": 420.1025023729327,
+      "check_counts": false
+    }
+  },
+  "metadata": {
+    "source_position": {
+      "phi_in_deg": 0.0,
+      "r_in_mm": 44.0,
+      "z_in_mm": 4.0
+    },
+    "live_time_s": 18000,
+    "high_voltage_V": 4200
+  },
+  "fit_60": {
+    "parameters": {
+      "N60": {
+        "value": 1000371.3960356927,
+        "error": 3108.9741645262693
+      },
+      "mu60": {
+        "value": 59.51619005470488,
+        "error": 0.0006392218663293647
+      },
+      "sigma60": {
+        "value": 0.28724882428621246,
+        "error": 0.00036959174518752524
+      },
+      "N60_tail": {
+        "value": 90773.27652178686,
+        "error": 1771.9127307803356
+      },
+      "tau60": {
+        "value": 0.5956278207342396,
+        "error": 0.032519244830053196
+      },
+      "B60": {
+        "value": 11072.718764285017,
+        "error": 84.87882164298844
+      },
+      "S60": {
+        "value": 2.5342493688211034,
+        "error": 0.06856158979765525
+      }
+    },
+    "parameter_order": [
+      "N60",
+      "mu60",
+      "sigma60",
+      "N60_tail",
+      "tau60",
+      "B60",
+      "S60"
+    ],
+    "continuum_parameterization": "B + B*S*sum(Phi((mu-E)/sigma)); B in counts/keV, S dimensionless",
+    "fit_method": "pygama.math.binned_fitting.fit_binned / Least Squares",
+    "chi_square": 58.030801698090805,
+    "p_value": 0.06262152507486374,
+    "fwhm_reference": "60",
+    "fwhm_peaks": {
+      "60": {
+        "value": 0.6764192764056589,
+        "error": 0.0008703220334024882
+      }
+    },
+    "covariance": [
+      [
+        9665720.35569213,
+        -1.6428688689566375,
+        0.7988076982559573,
+        -3674887.402208786,
+        89.02922420452455,
+        -24252.656409698928,
+        -137.6080255718818
+      ],
+      [
+        -1.6428688689566375,
+        4.086046935349123e-07,
+        -1.6022245557813021e-07,
+        0.7746291798251992,
+        -1.600453853429172e-05,
+        0.0010510628753794362,
+        2.4994067508514138e-05
+      ],
+      [
+        0.7988076982559573,
+        -1.6022245557813021e-07,
+        1.3659807730098702e-07,
+        -0.40797411827724595,
+        7.257552288943784e-06,
+        -0.004805025926774322,
+        -9.521164067207463e-06
+      ],
+      [
+        -3674887.402208786,
+        0.7746291798251992,
+        -0.40797411827724595,
+        3139674.725501598,
+        -24.343826112653932,
+        9528.744743173707,
+        10.827436443584796
+      ],
+      [
+        89.02922420452455,
+        -1.600453853429172e-05,
+        7.257552288943784e-06,
+        -24.343826112653932,
+        0.0010575701518013038,
+        -0.15674040426960376,
+        -0.0018748052601260503
+      ],
+      [
+        -24252.656409698928,
+        0.0010510628753794362,
+        -0.004805025926774322,
+        9528.744743173707,
+        -0.15674040426960376,
+        7204.414363505887,
+        -2.0678809403688674
+      ],
+      [
+        -137.6080255718818,
+        2.4994067508514138e-05,
+        -9.521164067207463e-06,
+        10.827436443584796,
+        -0.0018748052601260503,
+        -2.0678809403688674,
+        0.004700845606705135
+      ]
+    ],
+    "fit_range_keV": [
+      57.0,
+      62.0
+    ],
+    "fwhm": 0.6764192764056589,
+    "fwhm_error": 0.0008703220334024882,
+    "deviance": 57.680146206007194,
+    "ndof": 43,
+    "full_rank": true,
+    "at_bounds": false,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nfev": null,
+    "message": "pygama fit_binned: Least Squares; wrapper does not expose Minuit convergence status"
+  },
+  "fit_100": {
+    "parameters": {
+      "N99": {
+        "value": 16653.036269684228,
+        "error": 262.6978457463847
+      },
+      "mu99": {
+        "value": 98.86884829051296,
+        "error": 0.004927023737877789
+      },
+      "sigma99": {
+        "value": 0.3087971302360854,
+        "error": 0.004841786552304439
+      },
+      "N103": {
+        "value": 22395.95890611675,
+        "error": 262.18724828409177
+      },
+      "mu103": {
+        "value": 102.86701101282847,
+        "error": 0.00372618167282468
+      },
+      "sigma103": {
+        "value": 0.30502776108185803,
+        "error": 0.003629034386955776
+      },
+      "N101": {
+        "value": 2123.8611965150035,
+        "error": 6796.765536803098
+      },
+      "mu101": {
+        "value": 101.00206569492887,
+        "error": 0.0037214893836292617
+      },
+      "sigma101": {
+        "value": 0.020344095111279773,
+        "error": 0.19998471161172404
+      },
+      "B100": {
+        "value": 17938.075894815684,
+        "error": 103.01877497460191
+      },
+      "S100": {
+        "value": 0.06449257123101396,
+        "error": 0.005180014496710999
+      }
+    },
+    "parameter_order": [
+      "N99",
+      "mu99",
+      "sigma99",
+      "N103",
+      "mu103",
+      "sigma103",
+      "N101",
+      "mu101",
+      "sigma101",
+      "B100",
+      "S100"
+    ],
+    "continuum_parameterization": "B + B*S*sum(Phi((mu-E)/sigma)); B in counts/keV, S dimensionless",
+    "fit_method": "pygama.math.binned_fitting.fit_binned / Least Squares",
+    "chi_square": 153.0461730994295,
+    "p_value": 2.5913222838093537e-08,
+    "fwhm_reference": "99",
+    "fwhm_peaks": {
+      "99": {
+        "value": 0.7271616582225386,
+        "error": 0.01140153580909754
+      },
+      "103": {
+        "value": 0.718285472350781,
+        "error": 0.008545722755091202
+      },
+      "101": {
+        "value": 0.04790668204994384,
+        "error": 0.47092799859752005
+      }
+    },
+    "covariance": [
+      [
+        69010.15815985337,
+        -0.14338213403566563,
+        0.6895027156491144,
+        6696.728329587001,
+        -0.07430538793706604,
+        0.06672813127554797,
+        6652.693142332165,
+        -0.0073925808858057735,
+        0.0032610563875076323,
+        -147.90664617865585,
+        -0.4259231786741154
+      ],
+      [
+        -0.14338213403566563,
+        2.427640675340077e-05,
+        -1.6251373740706141e-06,
+        0.06584020648216887,
+        9.33549043393056e-07,
+        6.886102695683043e-07,
+        -0.008181639958907189,
+        9.067983900061288e-09,
+        -3.932221807689487e-09,
+        -0.0893605348808975,
+        5.835295852113022e-06
+      ],
+      [
+        0.6895027156491144,
+        -1.6251373740706141e-06,
+        2.3443429541217257e-05,
+        0.09085930655998102,
+        -9.539166503973e-07,
+        9.064092894678043e-07,
+        0.08783278744961141,
+        -9.762415630204604e-08,
+        4.313014843572758e-08,
+        -0.004871838027267538,
+        -5.45213278896036e-06
+      ],
+      [
+        6696.728329587001,
+        0.06584020648216887,
+        0.09085930655998102,
+        68742.1531628036,
+        0.015032215150265305,
+        0.472490435658749,
+        5644.780463273069,
+        -0.006285012693070057,
+        0.0028081704043134387,
+        -11829.108816247368,
+        0.33199611014125374
+      ],
+      [
+        -0.07430538793706604,
+        9.33549043393056e-07,
+        -9.539166503973e-07,
+        0.015032215150265305,
+        1.3884706472450989e-05,
+        1.3266913929240065e-07,
+        -0.006658800276268018,
+        7.432979657116064e-09,
+        -3.3740809676679603e-09,
+        -0.06470573798784521,
+        4.277873168549692e-06
+      ],
+      [
+        0.06672813127554797,
+        6.886102695683043e-07,
+        9.064092894678043e-07,
+        0.472490435658749,
+        1.3266913929240065e-07,
+        1.3170060330642154e-05,
+        0.05744284782052584,
+        -6.388495521620596e-08,
+        2.8331588371443535e-08,
+        -0.12170280901100965,
+        3.4638822230521056e-06
+      ],
+      [
+        6652.693142332165,
+        -0.008181639958907189,
+        0.08783278744961141,
+        5644.780463273069,
+        -0.006658800276268018,
+        0.05744284782052584,
+        79595404.87954932,
+        -30.915232808949813,
+        -151.46600106033299,
+        -3079.8040071850046,
+        -0.022348720268831782
+      ],
+      [
+        -0.0073925808858057735,
+        9.067983900061288e-09,
+        -9.762415630204604e-08,
+        -0.006285012693070057,
+        7.432979657116064e-09,
+        -6.388495521620596e-08,
+        -30.915232808949813,
+        1.3849589941585148e-05,
+        5.8529562026086716e-05,
+        0.003429408937602703,
+        2.4658125531680392e-08
+      ],
+      [
+        0.0032610563875076323,
+        -3.932221807689487e-09,
+        4.313014843572758e-08,
+        0.0028081704043134387,
+        -3.3740809676679603e-09,
+        2.8331588371443535e-08,
+        -151.46600106033299,
+        5.8529562026086716e-05,
+        0.0002887062384595375,
+        -0.0015331108064444933,
+        -1.0372227763567298e-08
+      ],
+      [
+        -147.90664617865585,
+        -0.0893605348808975,
+        -0.004871838027267538,
+        -11829.108816247368,
+        -0.06470573798784521,
+        -0.12170280901100965,
+        -3079.8040071850046,
+        0.003429408937602703,
+        -0.0015331108064444933,
+        10612.867997268484,
+        -0.42790829223578375
+      ],
+      [
+        -0.4259231786741154,
+        5.835295852113022e-06,
+        -5.45213278896036e-06,
+        0.33199611014125374,
+        4.277873168549692e-06,
+        3.4638822230521056e-06,
+        -0.022348720268831782,
+        2.4658125531680392e-08,
+        -1.0372227763567298e-08,
+        -0.42790829223578375,
+        2.683732331485393e-05
+      ]
+    ],
+    "fit_range_keV": [
+      97.0,
+      105.0
+    ],
+    "fwhm": 0.7271616582225386,
+    "fwhm_error": 0.01140153580909754,
+    "deviance": 156.761876033336,
+    "ndof": 69,
+    "full_rank": true,
+    "at_bounds": false,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nfev": null,
+    "message": "pygama fit_binned: Least Squares; wrapper does not expose Minuit convergence status"
+  },
+  "counting_resolution": {
+    "file": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml",
+    "available_files": [
+      "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V10784A/c1/am_HS1_lat_dlt/char_data-V10784A-am_HS1_lat_dlt-r001-20221212T013738Z-par_hit.yaml"
+    ],
+    "file_selection": "first file in sorted order",
+    "measurement": "am_HS1_lat_dlt",
+    "energy_parameter": "cuspEmax_ctc_cal",
+    "parameters": {
+      "a": 0.3707061898134666,
+      "b": 0.0018342564277353645,
+      "c": 2.63393454094955e-08
+    },
+    "fwhm_to_sigma": 2.355,
+    "expression": "sqrt(a + b*E + c*E**2) / 2.355",
+    "uncertainty_note": "Resolution parameters and window boundaries treated as fixed"
+  },
+  "ratio_counting": {
+    "value": 25.706296042232065,
+    "error": 0.25895797716364904,
+    "definition": "N60 / (N99 + N103)",
+    "uncertainty_method": "Poisson delta method; shared-sideband covariance included; fixed windows",
+    "denominator": 41911.25000000005,
+    "denominator_error": 420.1025023729327,
+    "check_counts": false
+  },
+  "ratio": {
+    "value": 25.618364609177757,
+    "error": 0.26719593463810354,
+    "definition": "N60 / (N99 + N103)",
+    "uncertainty_method": "Delta method; includes Cov(N99,N103); disjoint fit windows",
+    "check_fit": false
+  },
+  "DLF": {
+    "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+    "windows": {
+      "slow_pulse": {
+        "requested_range_keV": [
+          35.0,
+          40.0
+        ],
+        "actual_range_keV": [
+          35.0,
+          40.0
+        ],
+        "width_keV": 5.0,
+        "counts": 0.0,
+        "error": 0.0
+      },
+      "background": {
+        "requested_range_keV": [
+          80.0,
+          85.0
+        ],
+        "actual_range_keV": [
+          80.0,
+          85.0
+        ],
+        "width_keV": 5.0,
+        "counts": 81921.0,
+        "error": 286.21844804274934
+      },
+      "slow_pulse_inner": {
+        "requested_range_keV": [
+          35.0,
+          40.0
+        ],
+        "actual_range_keV": [
+          35.0,
+          40.0
+        ],
+        "width_keV": 5.0,
+        "counts": 0.0,
+        "error": 0.0
+      },
+      "background_alternative": {
+        "requested_range_keV": [
+          80.0,
+          85.0
+        ],
+        "actual_range_keV": [
+          80.0,
+          85.0
+        ],
+        "width_keV": 5.0,
+        "counts": 81921.0,
+        "error": 286.21844804274934
+      }
+    },
+    "background_scale": 1.0,
+    "SP_net": {
+      "value": -81921.0,
+      "error": 286.21844804274934
+    },
+    "N60_net": {
+      "value": 1077383.0,
+      "error": 1081.044402418328
+    },
+    "ratio": {
+      "value": -0.07603702675835798,
+      "error": 0.00027639946229688565
+    },
+    "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
+    "check_counts": true
+  },
+  "status": "ok"
+}

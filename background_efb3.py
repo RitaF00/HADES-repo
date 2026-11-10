@@ -1,7 +1,6 @@
 """Calibrate each efb3 background run using its first 15 LH5 files.
 Use pygama quadratic calibration, then apply it to ALL QC-selected finite run events.
 Output paths and existing output filenames are preserved.
-Run: pixi run python background_efb3_first15_quadratic_QC.py
 """
 from pathlib import Path
 import json
