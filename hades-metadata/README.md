@@ -15,8 +15,6 @@ Metadata database for the LEGEND HPGe characterization test stand at HADES.
 - `hardware/`
   - `configuration` → metadata from the DAQ system (see
     [legend-exp/hades-l200tests-daq](https://github.com/legend-exp/hades-l200tests-daq))
-  - `detectors` →
-    [legend-detectors](https://github.com/legend-exp/legend-detectors)
   - `holder_wrap` → dimensions of the detector holder and mylar wrap.
 
 ## Basic usage

@@ -41,6 +41,6 @@ repos:
       - id: check-readthedocs
 
   - repo: https://github.com/legend-exp/pylegendmeta
-    rev: "v1.5.0"
+    rev: "v1.3.5"
     hooks:
       - id: validate-validity
