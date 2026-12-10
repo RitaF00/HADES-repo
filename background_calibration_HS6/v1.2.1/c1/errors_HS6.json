@@ -1,0 +1,12 @@
+[
+    {
+        "detector": "V06659A",
+        "run": null,
+        "error": "ValueError: V06659A: no same-card pair with available files for am_HS6_top_dlt/first available run."
+    },
+    {
+        "detector": "V11924A",
+        "run": null,
+        "error": "FileNotFoundError: /global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/hades-metadata/hardware/configuration/V11924A/c1/bkg[.json|.yml|.yaml] is not a valid file or directory"
+    }
+]

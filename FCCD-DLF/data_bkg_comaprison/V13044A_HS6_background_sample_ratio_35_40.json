@@ -1,0 +1,17 @@
+{
+  "detector": "V13044A",
+  "measure": "am_HS6_top_dlt",
+  "label": "HS6",
+  "source_run": "run0001",
+  "background_run": "run0001",
+  "energy_window_keV": [
+    35.0,
+    40.0
+  ],
+  "background_live_time_scale": 0.35294117647058826,
+  "background_counts_raw": 8119,
+  "background_counts_scaled_to_source_live_time": 2865.529411764706,
+  "sample_counts": 850317,
+  "ratio_background_over_sample": 0.0033699542779512884,
+  "spectrum_selection": "before QC for both background and sample"
+}

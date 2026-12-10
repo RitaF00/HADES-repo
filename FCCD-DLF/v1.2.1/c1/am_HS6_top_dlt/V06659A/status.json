@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "detector": "V06659A",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measure": "am_HS6_top_dlt",
+  "run": "run0001",
+  "background_run": null,
+  "output": "/global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/FCCD-DLF/v1.2.1/c1/am_HS6_top_dlt/V06659A"
+}

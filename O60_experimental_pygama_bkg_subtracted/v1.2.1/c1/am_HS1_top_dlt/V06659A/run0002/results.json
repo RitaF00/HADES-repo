@@ -1,0 +1,31 @@
+{
+  "detector": "V06659A",
+  "run": "run0002",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measurement": "am_HS1_top_dlt",
+  "errors": [
+    "Histogram: ValueError: Interface card missing/ambiguous; set interface_card_path to the exact metadata key path. Top-level keys: ['campaign', 'daq_settings', 'detector', 'elog', 'high_voltage_in_V', 'measurement', 'run', 'run_live_time_in_s', 'run_start_time', 'shifter', 'source_position']; matches: []"
+  ],
+  "qc_applied": true,
+  "qc_selection": "~is_discharge & (is_valid_cal == 1) & isfinite(energy)",
+  "counting_method": null,
+  "metadata": {
+    "source_position": {
+      "phi_in_deg": 0.0,
+      "r_in_mm": 77.0,
+      "z_in_mm": 3.0
+    },
+    "live_time_s": 18000,
+    "high_voltage_V": 3000
+  },
+  "ratio_counting": null,
+  "ratio": {
+    "value": null,
+    "error": null,
+    "definition": "N60 / (N99 + N103)",
+    "uncertainty_method": "Delta method; includes Cov(N99,N103); disjoint fit windows"
+  },
+  "DLF": null,
+  "status": "incomplete"
+}

@@ -1,0 +1,17 @@
+{
+  "detector": "V14654A",
+  "measure": "am_HS1_top_dlt",
+  "label": "HS1",
+  "source_run": "run0003",
+  "background_run": "run0002",
+  "energy_window_keV": [
+    35.0,
+    40.0
+  ],
+  "background_live_time_scale": 1.0,
+  "background_counts_raw": 46824,
+  "background_counts_scaled_to_source_live_time": 46824.0,
+  "sample_counts": 147129,
+  "ratio_background_over_sample": 0.31825133046510207,
+  "spectrum_selection": "before QC for both background and sample"
+}

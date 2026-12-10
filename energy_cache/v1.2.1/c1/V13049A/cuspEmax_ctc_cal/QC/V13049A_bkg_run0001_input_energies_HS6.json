@@ -1,0 +1,516 @@
+{
+    "energy_field": "hit/cuspEmax_ctc_cal",
+    "qc_selection": "finite energy & ~is_discharge & bool(is_positive_polarity_candidate)",
+    "files": [
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T150252Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259374078429092
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T151253Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381671039676
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T152257Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259379214267248
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T153258Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259378761658038
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T154300Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259354832534509
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T155304Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259378063082279
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T160305Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259379833190281
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T161307Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259378827675763
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T162309Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259365561924709
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T163312Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259352802119807
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T164315Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259377187456415
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T165317Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259380586877425
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T170321Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259380267095189
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T171324Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381723223908
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T172328Z-tier_hit.lh5",
+            "size": 2658304,
+            "mtime_ns": 1774259364082016152
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T173330Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259381276625288
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T174333Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259372006523526
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T175335Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381333777424
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T180339Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382365641522
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T181342Z-tier_hit.lh5",
+            "size": 2650112,
+            "mtime_ns": 1774259365132386444
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T182346Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259366370396778
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T183347Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381626398244
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T184351Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259376659252534
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T185355Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377072538669
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T190357Z-tier_hit.lh5",
+            "size": 2650112,
+            "mtime_ns": 1774259369758631914
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T191400Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377330298062
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T192404Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259354573536853
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T193407Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259379079677738
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T194410Z-tier_hit.lh5",
+            "size": 2654208,
+            "mtime_ns": 1774259359422927306
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T195411Z-tier_hit.lh5",
+            "size": 2621440,
+            "mtime_ns": 1774259381778225312
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T200415Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381154746695
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T201416Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259378876218058
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T202419Z-tier_hit.lh5",
+            "size": 2658304,
+            "mtime_ns": 1774259362264925073
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T203423Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382122156449
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T204426Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259370745443070
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T205428Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259378394909736
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T210432Z-tier_hit.lh5",
+            "size": 2650112,
+            "mtime_ns": 1774259364278428696
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T211434Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382193070214
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T212435Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259377262455072
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T213437Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259367962451284
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T214438Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259376185030973
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T215441Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259372664278168
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T220445Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259367290828821
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T221448Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259370629973707
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T222449Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381485620665
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T223453Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259376996248142
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T224455Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259379484666112
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T225456Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259379544644924
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T230457Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259358071209316
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T231500Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259368184773716
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T232503Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259378446439651
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T233506Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259353777765848
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T234509Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259381841314898
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250630T235513Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259379940173574
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T000516Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259372899312122
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T001519Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259376717860171
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T002521Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381037088814
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T003523Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377421713155
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T004527Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377119112411
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T005529Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377648693724
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T010532Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259379591323173
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T011534Z-tier_hit.lh5",
+            "size": 2654208,
+            "mtime_ns": 1774259364597830434
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T012536Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377378519049
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T013540Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382653210325
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T014544Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259366927260275
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T015547Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382252624486
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T020550Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259379719258182
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T021554Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259373459530030
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T022557Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381566862980
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T023601Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259380690351610
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T024605Z-tier_hit.lh5",
+            "size": 2666496,
+            "mtime_ns": 1774259362553386223
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T025608Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259366052007484
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T030611Z-tier_hit.lh5",
+            "size": 2650112,
+            "mtime_ns": 1774259369913537073
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T031614Z-tier_hit.lh5",
+            "size": 2686976,
+            "mtime_ns": 1774259355114733850
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T032617Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382586441909
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T033620Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259379757644372
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T034622Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259374379752200
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T035623Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259376290715692
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T040626Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259371452336856
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T041630Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259381234651773
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T042632Z-tier_hit.lh5",
+            "size": 2621440,
+            "mtime_ns": 1774259380735187936
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T043635Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259373159943223
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T044637Z-tier_hit.lh5",
+            "size": 2646016,
+            "mtime_ns": 1774259365910602921
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T045641Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259377821217809
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T050642Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259378550210947
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T051646Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259372231000594
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T052649Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259373569636492
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T053650Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381393903934
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T054653Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259381961221212
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T055657Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259377457009450
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T060701Z-tier_hit.lh5",
+            "size": 2625536,
+            "mtime_ns": 1774259380414414020
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T061703Z-tier_hit.lh5",
+            "size": 2666496,
+            "mtime_ns": 1774259366225468797
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T062706Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259382456611910
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T063710Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259380977665774
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T064714Z-tier_hit.lh5",
+            "size": 2633728,
+            "mtime_ns": 1774259379259677278
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T065718Z-tier_hit.lh5",
+            "size": 2666496,
+            "mtime_ns": 1774259367609875221
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T070719Z-tier_hit.lh5",
+            "size": 2617344,
+            "mtime_ns": 1774259380855383985
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T071723Z-tier_hit.lh5",
+            "size": 2629632,
+            "mtime_ns": 1774259378173213599
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T072725Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259371873379934
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T073726Z-tier_hit.lh5",
+            "size": 2666496,
+            "mtime_ns": 1774259359158034837
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T074728Z-tier_hit.lh5",
+            "size": 2641920,
+            "mtime_ns": 1774259376941736295
+        },
+        {
+            "path": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V13049A/c1/bkg/char_data-V13049A-bkg-r001-20250701T075732Z-tier_hit.lh5",
+            "size": 2637824,
+            "mtime_ns": 1774259374844698210
+        }
+    ]
+}

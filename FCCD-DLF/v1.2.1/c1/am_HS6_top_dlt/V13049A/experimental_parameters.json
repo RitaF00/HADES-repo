@@ -1,0 +1,166 @@
+{
+  "detector": "V13049A",
+  "run": "run0001",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb2",
+  "N60_fit": {
+    "value": 5259957.008025461,
+    "error": 48683.85378040865
+  },
+  "N99_plus_N103_fit": {
+    "value": 18176.011425491313,
+    "error": 205.52130756658275
+  },
+  "OAm_fit": {
+    "value": 289.3900584067926,
+    "error": 4.228661807959373
+  },
+  "cov_N99_N103": 2427.979365333723,
+  "SP_net": {
+    "value": 739977.9411764706,
+    "error": 862.7270494992703,
+    "window_counts": 739977.9411764706,
+    "selected_energy_range": [
+      35.0,
+      40.0
+    ]
+  },
+  "N60_counting": {
+    "value": 7309880.147058827,
+    "error": 2920.280989069562,
+    "window_counts": 7887863.176470589,
+    "sideband_counts": 525439.1176470588,
+    "sideband_scale": 1.0999999999999943,
+    "selected_energy_range": [
+      58.400000000000006,
+      60.599999999999994
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.10122983226670346,
+    "error": 0.00012475851361850852
+  },
+  "SP_window_keV": [
+    35.0,
+    40.0
+  ],
+  "SP_sideband_keV": null,
+  "N60_nominal_window_keV": [
+    58.41977297476699,
+    60.58022702523301
+  ],
+  "N60_sidebands_keV": [
+    [
+      56.5,
+      57.5
+    ],
+    [
+      61.5,
+      62.5
+    ]
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 3283.3529411764707,
+      "error": 57.36717772023281,
+      "window_counts": 3283.3529411764707,
+      "selected_energy_range": [
+        35.0,
+        40.0
+      ]
+    },
+    "N60_counting": {
+      "value": 7318162.405882356,
+      "error": 2917.559111797128,
+      "window_counts": 7884890.235294118,
+      "sideband_counts": 515207.11764705885,
+      "sideband_scale": 1.0999999999999943,
+      "selected_energy_range": [
+        58.400000000000006,
+        60.599999999999994
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 0.00044865811375507383,
+      "error": 7.841054436926372e-06
+    },
+    "SP_window_keV": [
+      35.0,
+      40.0
+    ],
+    "SP_sideband_keV": null,
+    "N60_nominal_window_keV": [
+      58.41977297476699,
+      60.58022702523301
+    ],
+    "N60_sidebands_keV": [
+      [
+        56.5,
+        57.5
+      ],
+      [
+        61.5,
+        62.5
+      ]
+    ]
+  },
+  "AoE_shift": -0.10078117415294838,
+  "AoE_relative_shift_percent": 99.55679259393315,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": -0.10078117415294838,
+    "relative_shift_percent": 99.55679259393315,
+    "with_AoE": {
+      "SP_net": {
+        "value": 3283.3529411764707,
+        "error": 57.36717772023281,
+        "window_counts": 3283.3529411764707,
+        "selected_energy_range": [
+          35.0,
+          40.0
+        ]
+      },
+      "N60_counting": {
+        "value": 7318162.405882356,
+        "error": 2917.559111797128,
+        "window_counts": 7884890.235294118,
+        "sideband_counts": 515207.11764705885,
+        "sideband_scale": 1.0999999999999943,
+        "selected_energy_range": [
+          58.400000000000006,
+          60.599999999999994
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 0.00044865811375507383,
+        "error": 7.841054436926372e-06
+      },
+      "SP_window_keV": [
+        35.0,
+        40.0
+      ],
+      "SP_sideband_keV": null,
+      "N60_nominal_window_keV": [
+        58.41977297476699,
+        60.58022702523301
+      ],
+      "N60_sidebands_keV": [
+        [
+          56.5,
+          57.5
+        ],
+        [
+          61.5,
+          62.5
+        ]
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source minus live-time-scaled compatible background in 35-40 keV",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

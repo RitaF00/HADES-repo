@@ -1,0 +1,327 @@
+{
+  "detector": "V06643A",
+  "run": "run0003",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb3",
+  "FCCD": {
+    "uncorrelated": {
+      "error_minus": 0.01749315818156675,
+      "error_plus": 0.01749315818156675
+    },
+    "correlated": {
+      "error_minus": 0.03547054222056838,
+      "error_plus": 0.03547054222056838
+    },
+    "total": {
+      "error_minus": 0.03954958847556368,
+      "error_plus": 0.03954958847556368
+    },
+    "data_stat": {
+      "error_minus": 0.017458184608869134,
+      "error_plus": 0.017458184608869134
+    },
+    "I1": {
+      "value": 76.41121701171853,
+      "stat_error": 1.049086951265377,
+      "syst_error": 2.080603215478107
+    },
+    "mu1": {
+      "value": 0.7676518858446374,
+      "stat_error": 0.002000269287910054,
+      "units": "mm^-1"
+    },
+    "calibration": {
+      "f": 76.41121701171853,
+      "f_stat_error": 1.049086951265377,
+      "f_syst_error": 2.080603215478107,
+      "a0": 7.0438525709597215,
+      "a0_stat_error": 0.09603884351536827,
+      "a0_syst_error": 0.191797263302912,
+      "reference_length_mm": 1.0,
+      "formula": "f=R1*I6/R6*exp[-(mu6-b1)*L]; a0=a1/f",
+      "f_total_error": 2.3301272865603546,
+      "a0_total_error": 0.21449860063472664
+    },
+    "raw_MC_fit": {
+      "a": 538.2293473981548,
+      "b": 0.7676518858446374,
+      "covariance": [
+        [
+          1.331588154591834,
+          0.0019370987563346303
+        ],
+        [
+          0.0019370987563346303,
+          4.001077224156195e-06
+        ]
+      ]
+    },
+    "HS6_reference": {
+      "directory": "/global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/FCCD-DLF/v1.2.1/c1/am_HS6_top_dlt/V06643A",
+      "R6": {
+        "value": 491.0333708107591,
+        "error": 6.580735123375198
+      },
+      "I6": {
+        "value": 841.5876694291275,
+        "stat_error": 0.4952411936162749,
+        "syst_error": 22.915614743479765
+      },
+      "mu6": {
+        "value": 0.8080010470663845,
+        "stat_error": 0.0007664862107893195,
+        "syst_error": 0.0,
+        "units": "mm^-1",
+        "systematic_assumption": "Only uniform observable normalization variations modeled; shape systematics not evaluated."
+      }
+    },
+    "chi_square": 1.7063732845212205,
+    "ndof": 48,
+    "systematics_percent": {
+      "Gamma line probability": 1.81,
+      "Geant4": 2.0,
+      "Source thickness": 0.01,
+      "Source material": 0.01,
+      "Cryostat thickness": 0.37,
+      "Wrap thickness": 0.03,
+      "Wrap material": 0.01
+    },
+    "error_propagation": "Joint first-order propagation, including shared R1 and a1 cancellations.",
+    "mc_stat": {
+      "error_minus": 0.001105609934814559,
+      "error_plus": 0.001105609934814559
+    },
+    "fit_covariance_stat_error": 0.001105609934814559,
+    "value_mm": 0.6492903202939001
+  },
+  "DLF": {
+    "value": 0.4661763687,
+    "correlated": {
+      "error_minus": 0.0372032464,
+      "error_plus": 0.025871281199999985
+    },
+    "uncorrelated": {
+      "error_minus": 0.016468917000000027,
+      "error_plus": 0.012951163200000004
+    },
+    "total": {
+      "error_minus": 0.04454067480000001,
+      "error_plus": 0.02932126369999999
+    },
+    "data_stat": {
+      "error_minus": 0.0027398572000000287,
+      "error_plus": 0.0027574975999999918
+    },
+    "mc_stat": {
+      "error_minus": 0.002991826700000033,
+      "error_plus": 0.0029951826999999875
+    },
+    "systematics": {
+      "correlated": {
+        "Gamma line probability": 1.81,
+        "Geant4": 2.0,
+        "Source thickness": 0.01,
+        "Source material": 0.01,
+        "Cryostat thickness": 0.37,
+        "Wrap thickness": 0.03,
+        "Wrap material": 0.01
+      },
+      "Fixed FCCD": {
+        "depths_mm": [
+          0.6492903202939001,
+          0.6138197780733318,
+          0.6847608625144684,
+          0.6317971621123334,
+          0.6667834784754668
+        ],
+        "classification": "Inherited from FCCD components"
+      }
+    },
+    "diagnostics": {
+      "A/E selection": {
+        "included_in_DLF_uncertainty": false,
+        "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+        "status": "ok",
+        "shift": 1.0385496721609269,
+        "relative_shift_percent": 2915.364538797925,
+        "with_AoE": {
+          "SP_net": {
+            "value": 92986.0,
+            "error": 304.936058871364
+          },
+          "N60_counting": {
+            "value": 86565.2,
+            "error": 298.5239018906192,
+            "window_counts": 87908.0,
+            "sideband_counts": 1492.0,
+            "sideband_scale": 0.9000000000000057,
+            "selected_energy_range": [
+              58.599999999999994,
+              60.400000000000006
+            ]
+          },
+          "SP_N60_counting": {
+            "value": 1.0741729933044688,
+            "error": 0.005111840514503649
+          },
+          "SP_window_keV": [
+            35,
+            40
+          ],
+          "SP_sideband_keV": null,
+          "N60_nominal_window_keV": [
+            58.63021664434122,
+            60.36978335565878
+          ]
+        },
+        "error": null
+      }
+    },
+    "MC_points": {
+      "DLF": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "ratio": [
+        0.07300647937036325,
+        0.06845858772659286,
+        0.06415293309438053,
+        0.059938330983402205,
+        0.05593553650433117,
+        0.0521978471536821,
+        0.04816024520628685,
+        0.044267825748930505,
+        0.04078594296682349,
+        0.03680088153750133,
+        0.033201640151418174,
+        0.029161544175406926,
+        0.025694905206929932,
+        0.022331490789916305,
+        0.01897006276182137,
+        0.015652768503397606,
+        0.012693307260672823,
+        0.009615424035900696,
+        0.006260532200521504,
+        0.003229351045252009,
+        0.00022222732546209366
+      ],
+      "error": [
+        0.0003077776070085466,
+        0.0002974026255944673,
+        0.0002873128685559312,
+        0.00027718136961523223,
+        0.00026726724945779374,
+        0.00025771889436011124,
+        0.00024709680872185975,
+        0.0002364861596661116,
+        0.00022662616137260634,
+        0.00021485628871633573,
+        0.00020371111379965823,
+        0.0001905417858500916,
+        0.00017853267415474957,
+        0.0001661362011662888,
+        0.00015280987408426036,
+        0.00013850897840707074,
+        0.00012445209351389267,
+        0.00010798136573929907,
+        8.663970754526306e-05,
+        6.144875727847502e-05,
+        9.481428083564725e-06
+      ]
+    },
+    "FCCDs_varied_mm": [
+      0.6492903202939001,
+      0.6138197780733318,
+      0.6847608625144684,
+      0.6317971621123334,
+      0.6667834784754668
+    ]
+  },
+  "generation": {
+    "gamma_59p9keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_59p9keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 5.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 1.0579530807744302
+    },
+    "gamma_99keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_99keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.15712199999999998
+    },
+    "gamma_103keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_103keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.15092999999999998
+    },
+    "gamma_123p1keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_123p1keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.00774
+    },
+    "gamma_125p3keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_125p3keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.031579199999999995
+    },
+    "gamma_208p1keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_208p1keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.006122339999999999
+    },
+    "gamma_335p4keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_335p4keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.0038390399999999993
+    },
+    "gamma_662p4keV": {
+      "temporary_file_name": "V06643A_am_HS1_top_dlt_run0003_gamma_662p4keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.0028173599999999992
+    }
+  },
+  "fit_warnings": []
+}

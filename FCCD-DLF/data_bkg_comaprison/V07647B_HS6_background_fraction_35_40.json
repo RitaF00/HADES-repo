@@ -1,0 +1,29 @@
+{
+  "detector": "V07647B",
+  "measure": "am_HS6_top_dlt",
+  "label": "HS6",
+  "source_run": "run0001",
+  "background_run": "run0001",
+  "energy_window_keV": [
+    35.0,
+    40.0
+  ],
+  "background_live_time_s": 61200.0,
+  "source_live_time_s": 21600.0,
+  "background_scale_to_source_live_time": 0.35294117647058826,
+  "definition": "scaled background counts / source-spectrum counts in 35-40 keV",
+  "after_QC": {
+    "status": "ok",
+    "background_counts_raw": 6786,
+    "background_counts_scaled": 2395.0588235294117,
+    "source_spectrum_counts": 485959,
+    "ratio": 0.004928520355687232
+  },
+  "before_QC": {
+    "status": "ok",
+    "background_counts_raw": 7031,
+    "background_counts_scaled": 2481.529411764706,
+    "source_spectrum_counts": 536278,
+    "ratio": 0.004627319061689471
+  }
+}

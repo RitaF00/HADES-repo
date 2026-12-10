@@ -1,0 +1,181 @@
+{
+  "detector": "V06659A",
+  "run": "run0001",
+  "background_run": null,
+  "background_available": false,
+  "card": "efb2",
+  "N60_fit": {
+    "value": 3467687.7705474775,
+    "error": 8424.158364219544
+  },
+  "N99_plus_N103_fit": {
+    "value": 11696.287573755806,
+    "error": 138.02649610966054
+  },
+  "OAm_fit": {
+    "value": 296.4776428999826,
+    "error": 3.5720626697300184
+  },
+  "cov_N99_N103": 610.3207367449803,
+  "SP_net": {
+    "value": 296242.56,
+    "error": 551.420922780411,
+    "window_counts": 300759.0,
+    "sideband_counts": 6170.0,
+    "sideband_scale": 0.732,
+    "selected_energy_range": [
+      35.0,
+      40.0
+    ]
+  },
+  "N60_counting": {
+    "value": 3834593.2000000007,
+    "error": 2043.8532824055642,
+    "window_counts": 4025006.0,
+    "sideband_counts": 238016.0,
+    "sideband_scale": 0.7999999999999972,
+    "selected_energy_range": [
+      58.70000000000002,
+      60.30000000000001
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.07725527703955662,
+    "error": 0.00014958107204148807
+  },
+  "SP_window_keV": [
+    35.0,
+    40.0
+  ],
+  "SP_sideband_keV": [
+    77.0,
+    82.0
+  ],
+  "N60_nominal_window_keV": [
+    58.6580373352367,
+    60.3419626647633
+  ],
+  "N60_sidebands_keV": [
+    [
+      56.5,
+      57.5
+    ],
+    [
+      61.5,
+      62.5
+    ]
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 296742.428,
+      "error": 548.3605626811615,
+      "window_counts": 299027.0,
+      "sideband_counts": 3121.0,
+      "sideband_scale": 0.732,
+      "selected_energy_range": [
+        35.0,
+        40.0
+      ]
+    },
+    "N60_counting": {
+      "value": 2631463.0000000005,
+      "error": 1680.1863587114374,
+      "window_counts": 2737887.0,
+      "sideband_counts": 133030.0,
+      "sideband_scale": 0.7999999999999972,
+      "selected_energy_range": [
+        58.70000000000002,
+        60.30000000000001
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 0.1127670911580364,
+      "error": 0.0002204745943558534
+    },
+    "SP_window_keV": [
+      35.0,
+      40.0
+    ],
+    "SP_sideband_keV": [
+      77.0,
+      82.0
+    ],
+    "N60_nominal_window_keV": [
+      58.6580373352367,
+      60.3419626647633
+    ],
+    "N60_sidebands_keV": [
+      [
+        56.5,
+        57.5
+      ],
+      [
+        61.5,
+        62.5
+      ]
+    ]
+  },
+  "AoE_shift": 0.035511814118479784,
+  "AoE_relative_shift_percent": 45.96684586387135,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": 0.035511814118479784,
+    "relative_shift_percent": 45.96684586387135,
+    "with_AoE": {
+      "SP_net": {
+        "value": 296742.428,
+        "error": 548.3605626811615,
+        "window_counts": 299027.0,
+        "sideband_counts": 3121.0,
+        "sideband_scale": 0.732,
+        "selected_energy_range": [
+          35.0,
+          40.0
+        ]
+      },
+      "N60_counting": {
+        "value": 2631463.0000000005,
+        "error": 1680.1863587114374,
+        "window_counts": 2737887.0,
+        "sideband_counts": 133030.0,
+        "sideband_scale": 0.7999999999999972,
+        "selected_energy_range": [
+          58.70000000000002,
+          60.30000000000001
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 0.1127670911580364,
+        "error": 0.0002204745943558534
+      },
+      "SP_window_keV": [
+        35.0,
+        40.0
+      ],
+      "SP_sideband_keV": [
+        77.0,
+        82.0
+      ],
+      "N60_nominal_window_keV": [
+        58.6580373352367,
+        60.3419626647633
+      ],
+      "N60_sidebands_keV": [
+        [
+          56.5,
+          57.5
+        ],
+        [
+          61.5,
+          62.5
+        ]
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source: 35-40 keV minus 0.732 times 77-82 keV",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

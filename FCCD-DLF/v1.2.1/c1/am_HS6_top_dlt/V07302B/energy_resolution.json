@@ -1,0 +1,11 @@
+{
+  "model": "FWHM=sqrt(a+b*E+c*E^2)",
+  "parameters": {
+    "a": 0.23053584065493773,
+    "b": 0.0018331087642682543,
+    "c": 7.054017915576402e-09
+  },
+  "source": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V07302B/c1/am_HS1_lat_dlt/char_data-V07302B-am_HS1_lat_dlt-r001-20210702T094926Z-par_hit.yaml",
+  "selection": "First sorted am_HS1_lat_dlt YAML, as in the original notebook",
+  "legacy_HS1_fallback": false
+}

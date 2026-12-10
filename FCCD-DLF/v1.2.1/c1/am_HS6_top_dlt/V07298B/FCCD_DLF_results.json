@@ -1,0 +1,317 @@
+{
+  "detector": "V07298B",
+  "run": "run0001",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb1",
+  "FCCD": {
+    "correlated": {
+      "error_minus": 0.03470940709999992,
+      "error_plus": 0.033776884200000135
+    },
+    "uncorrelated": {
+      "error_minus": null,
+      "error_plus": null
+    },
+    "total": {
+      "error_minus": null,
+      "error_plus": null
+    },
+    "data_stat": {
+      "error_minus": 0.013421313699999882,
+      "error_plus": 0.013566131200000164
+    },
+    "mc_stat": {
+      "error_minus": null,
+      "error_plus": null
+    },
+    "fit_covariance_stat_error": 0.000582233538377684,
+    "systematics_percent": {
+      "Gamma line probability": 1.81,
+      "Geant4": 2.0,
+      "Source thickness": 0.01,
+      "Source material": 0.01,
+      "Cryostat thickness": 0.37,
+      "Wrap thickness": 0.03,
+      "Wrap material": 0.01
+    },
+    "I6": {
+      "value": 875.2781650307611,
+      "stat_error": 0.4923478143378065,
+      "syst_error": 23.83297421269303
+    },
+    "mu6": {
+      "value": 0.7953638748270756,
+      "stat_error": 0.0008143108155784622,
+      "syst_error": 0.0,
+      "units": "mm^-1",
+      "systematic_assumption": "Only uniform observable normalization variations modeled; shape systematics not evaluated."
+    },
+    "I6_mu6_stat_covariance": [
+      [
+        0.24240637028321516,
+        0.00033584697925620965
+      ],
+      [
+        0.00033584697925620965,
+        6.631021043680603e-07
+      ]
+    ],
+    "chi_square": 4888.82113302325,
+    "ndof": 48,
+    "value_mm": 1.0041723309
+  },
+  "DLF": {
+    "value": 0.4037411296,
+    "correlated": {
+      "error_minus": 0.02176930530000004,
+      "error_plus": 0.021002017899999947
+    },
+    "uncorrelated": {
+      "error_minus": 0.003962353299999999,
+      "error_plus": 0.003990092099999953
+    },
+    "total": {
+      "error_minus": null,
+      "error_plus": null
+    },
+    "data_stat": {
+      "error_minus": 0.0006637920000000519,
+      "error_plus": 0.0006653505999999476
+    },
+    "mc_stat": {
+      "error_minus": 0.003304563500000024,
+      "error_plus": 0.003319971499999963
+    },
+    "systematics": {
+      "correlated": {
+        "Gamma line probability": 1.81,
+        "Geant4": 2.0,
+        "Source thickness": 0.01,
+        "Source material": 0.01,
+        "Cryostat thickness": 0.37,
+        "Wrap thickness": 0.03,
+        "Wrap material": 0.01
+      },
+      "Fixed FCCD": {
+        "depths_mm": [
+          1.0041723309,
+          0.9694629238,
+          1.0379492151
+        ],
+        "classification": "Inherited from FCCD components"
+      }
+    },
+    "diagnostics": {
+      "A/E selection": {
+        "included_in_DLF_uncertainty": false,
+        "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+        "status": "ok",
+        "shift": -0.0024475752560695063,
+        "relative_shift_percent": 2.3018312375008234,
+        "with_AoE": {
+          "SP_net": {
+            "value": 609558.6666666666,
+            "error": 781.5713516869574,
+            "window_counts": 609558.6666666666,
+            "selected_energy_range": [
+              35.0,
+              40.0
+            ]
+          },
+          "N60_counting": {
+            "value": 5867681.233333331,
+            "error": 2534.4877244831073,
+            "window_counts": 6159592.333333332,
+            "sideband_counts": 324345.6666666667,
+            "sideband_scale": 0.9000000000000057,
+            "selected_energy_range": [
+              58.599999999999994,
+              60.400000000000006
+            ]
+          },
+          "SP_N60_counting": {
+            "value": 0.10388408000146024,
+            "error": 0.00014055439831276562
+          },
+          "SP_window_keV": [
+            35.0,
+            40.0
+          ],
+          "SP_sideband_keV": null,
+          "N60_nominal_window_keV": [
+            58.556940641936116,
+            60.443059358063884
+          ],
+          "N60_sidebands_keV": [
+            [
+              56.5,
+              57.5
+            ],
+            [
+              61.5,
+              62.5
+            ]
+          ]
+        },
+        "error": null
+      }
+    },
+    "partial_total": {
+      "error_minus": 0.022658170600000027,
+      "error_plus": 0.021897846599999993
+    },
+    "MC_points": {
+      "DLF": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ],
+      "ratio": [
+        0.20999400013586844,
+        0.1960522365606833,
+        0.18211058389327417,
+        0.16896033522882745,
+        0.15599377596879113,
+        0.1434003542632672,
+        0.1302291470088834,
+        0.11855050137156688,
+        0.1071355218594446,
+        0.09666468696147777,
+        0.08549886361718044,
+        0.0757185993606846,
+        0.06596332139794683,
+        0.05710399567603888,
+        0.04815864195241493,
+        0.03983835528067096,
+        0.03108016783320022,
+        0.02304106438264955,
+        0.01555454353322205,
+        0.007822986465606016,
+        0.0008239148168822238
+      ],
+      "error": [
+        0.0010425867866346835,
+        0.001001036841754175,
+        0.0009586657570180888,
+        0.0009177077769155196,
+        0.0008764806921176111,
+        0.0008354106560980085,
+        0.000791176683816584,
+        0.0007507119207140251,
+        0.0007097870630778284,
+        0.0006708110722838127,
+        0.0006273436845318338,
+        0.0005875609946439893,
+        0.0005458468397852822,
+        0.0005057840648258016,
+        0.00046253050559474983,
+        0.0004189732850584335,
+        0.000368441144925159,
+        0.0003159758019676238,
+        0.000258697652045472,
+        0.00018272840608683192,
+        5.885295524927783e-05
+      ]
+    },
+    "FCCDs_varied_mm": [
+      1.0041723309,
+      0.9694629238,
+      1.0379492151
+    ]
+  },
+  "generation": {
+    "gamma_59p9keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_59p9keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 30.724531199999994
+    },
+    "gamma_99keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_99keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.017363807999999998
+    },
+    "gamma_103keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_103keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.016679519999999996
+    },
+    "gamma_123p1keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_123p1keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.004276799999999999
+    },
+    "gamma_125p3keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_125p3keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.017449344
+    },
+    "gamma_208p1keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_208p1keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0033829487999999996
+    },
+    "gamma_335p4keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_335p4keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0021212927999999997
+    },
+    "gamma_662p4keV": {
+      "temporary_file_name": "V07298B_am_HS6_top_dlt_run0001_gamma_662p4keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0015567551999999998
+    }
+  },
+  "fit_warnings": [
+    {
+      "FCCD_mm": 0.0,
+      "message": "Peak fit at bounds; inspect components."
+    },
+    {
+      "FCCD_mm": 0.04081632653061224,
+      "message": "Peak fit at bounds; inspect components."
+    }
+  ]
+}

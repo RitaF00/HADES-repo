@@ -66,8 +66,7 @@ dpi = 300
 output_dir = base_dir / "O60_experimental_pygama" / version / campaign / measure
 hit_root = (Path("/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref")
             / version / "generated/tier/hit")
-names60 = ["N60", "mu60", "sigma60", "N60_tail", "tau60", "B60", "S60",
-           "N57", "mu57", "sigma57", "N53", "mu53", "sigma53"]
+names60 = ["N60", "mu60", "sigma60", "N60_tail", "tau60", "B60", "S60"]
 QC_SELECTION = "~is_discharge & is_valid_cal"
 names100 = ["N99", "mu99", "sigma99", "N103", "mu103", "sigma103",
             "N101", "mu101", "sigma101", "B100", "S100"]
@@ -430,7 +429,7 @@ resolution_measure = "am_HS1_lat_dlt"
 resolution_energy_parameter = "cuspEmax_ctc_cal"
 resolution_cache = {}
 counting_nsigma60 = 3.5
-counting_nsigma100 = 3.0
+counting_nsigma100 = 3.5
 
 
 def load_counting_resolution(detector):
@@ -587,19 +586,22 @@ def count_around_local_maxima(counts, bins, nominal, sidebands, resolution, nsig
 
 
 def counting_method60(counts, bins, resolution):
-    return count_around_local_maxima(
-        counts, bins, {"N60": 59.5},
-        {"left": (57.5, 58.5), "right": (61.5, 62.5)},
-        resolution, counting_nsigma60,
-    )
+    sigmas = {"N60": extract_sigma(59.5, resolution)}
+    result = count_region(counts, bins, {"N60": 59.5},
+                          {"left": (56.5, 57.5), "right": (61.5, 62.5)},
+                          sigmas, counting_nsigma60)
+    result["resolution_metadata"] = resolution
+    return result
 
 
 def counting_method100(counts, bins, resolution):
-    return count_around_local_maxima(
-        counts, bins, {"N99": 99.0, "N103": 103.0},
-        {"left": (94.0, 96.0), "right": (105.0, 107.0)},
-        resolution, counting_nsigma100,
-    )
+    sigmas = {"N99": extract_sigma(99.0, resolution),
+              "N103": extract_sigma(103.0, resolution)}
+    result = count_region(counts, bins, {"N99": 99.0, "N103": 103.0},
+                          {"left": (94.0, 96.0), "right": (105.0, 107.0)},
+                          sigmas, counting_nsigma100)
+    result["resolution_metadata"] = resolution
+    return result
 
 
 def counting_ratio(r60, r100):
@@ -814,34 +816,41 @@ def fit_region_pygama(counts, bins, region):
 current_fit_detector = None
 
 
-def fit_am60(counts, bins):
-    result = fit_region_pygama(counts, bins, "60")
-    p, errors = result["parameters"], result["errors"]
-    print("\nDATA — regione 60 keV")
-    for name, value, error in zip(names60, p, errors):
-        print(f"{name:12s} = {value:.6g} ± {error:.3g}")
-
-    print("\nLivelli del fondo (counts/keV):")
+def run_supplied_fit(counts, bins, region):
+    try:
+        resolution = load_counting_resolution(current_fit_detector)
+    except (OSError, ValueError, KeyError) as exc:
+        print(f"{current_fit_detector}: initial sigma fallback 0.30 keV: {exc}")
+        sigma_guess = None
+    else:
+        sigma_guess = lambda energy: extract_sigma(energy, resolution)
+    function = fit_hs6_60_supplied if region == "60" else fit_hs6_100_supplied
+    result = function(counts, bins, region=region, sample="data",
+                      detector=current_fit_detector, plot=False, sigma_guess=sigma_guess)
+    names = names60 if region == "60" else names100
+    if result["parameter_names"] != names:
+        raise RuntimeError("Unexpected supplied-fit parameter order")
     cov = result["covariance"]
-    var_left = cov[5, 5] + cov[6, 6] + 2 * cov[5, 6]
-    err_left = np.sqrt(var_left) if np.isfinite(var_left) and var_left >= 0 else np.nan
-    print(f"{'right':15s} = {p[5]:.6g} ± {errors[5]:.3g}")
-    print(f"{'step_height':15s} = {p[6]:.6g} ± {errors[6]:.3g}")
-    print(f"{'left':15s} = {p[5] + p[6]:.6g} ± {err_left:.3g}")
-
-    chi_square, ndof = result["chi_square"], result["ndof"]
-    print(f"\nChi² / ndof = {chi_square:.2f} / {ndof}")
-    print(f"Chi² ridotto = {chi_square / ndof:.3f}")
-    print(f"p-value = {result['p_value']:.4g}")
-    for name, status in zip(names60, result["active_mask"]):
-        if status:
-            side = "inferiore" if status < 0 else "superiore"
-            print(f"Vicino al limite {side}: {name}")
-
+    expected = np.maximum(result["components"]["total"], 1e-12)
+    observed = result["counts"]
+    reference = "60" if region == "60" else "99"
+    result.update(
+        full_rank=bool(np.isfinite(cov).all() and np.linalg.matrix_rank(cov) == len(names)),
+        deviance=float(2*np.sum(expected-observed+xlogy(observed, observed/expected))),
+        fwhm=result["fwhm_peaks"][reference]["value"],
+        fwhm_error=result["fwhm_peaks"][reference]["error"],
+        fwhm_reference=reference, nfev=None,
+        message="Supplied pygama fit; Minuit convergence status not exposed",
+        fit_method="Supplied HS6 function / pygama fit_binned / Least Squares",
+    )
     return result
 
 
-def fit_am_peak_vale(
+def fit_am60(counts, bins):
+    return run_supplied_fit(counts, bins, "60")
+
+
+def fit_hs6_60_supplied(
     counts,
     bins,
     region="60",
@@ -851,7 +860,6 @@ def fit_am_peak_vale(
     detector=None,
     plot=True,
     log_scale=True,
-    *,
     sigma_guess=None,
 ):
     """
@@ -990,7 +998,7 @@ def fit_am_peak_vale(
 
     def initial_sigma(energy):
         # Solo valore iniziale: sigma sarà libera nel fit.
-        sigma = builtins.float(sigma_guess(energy) if sigma_guess is not None else 0.30)
+        sigma = builtins.float((sigma_guess(energy) if sigma_guess is not None else 0.30))
 
         if not np.isfinite(sigma) or sigma <= 0:
             raise ValueError(
@@ -1286,7 +1294,7 @@ def fit_am_peak_vale(
     covariance = (
         np.asarray(cov, dtype=float)
         if cov is not None
-        else np.full((n_parameters, n_parameters), 0)
+        else np.full((n_parameters, n_parameters), np.nan)
     )
 
     expected = model(centers, *parameters)
@@ -1503,8 +1511,9 @@ def fit_am_peak_vale(
         "at_bounds": bool(np.any(active_mask)),
         "active_mask": active_mask,
         "figure": None,
-        "evaluate_density": lambda x: density(x, parameters),
     }
+
+    result["evaluate_density"] = lambda values: density(np.asarray(values, float), parameters)
 
     # ========================================================
     # PRINT RESULTS
@@ -1752,38 +1761,873 @@ def fit_am_peak_vale(
 
     return result
 
+def fit_hs6_100_supplied(
+    counts,
+    bins,
+    region="60",
+    sample="data",
+    variance=None,
+    fit_range=None,
+    detector=None,
+    plot=True,
+    log_scale=True,
+    sigma_guess=None,
+):
+    """
+    Tutte le sigma sono parametri liberi.
+    extract_sigma(E) viene usata soltanto per i valori iniziali.
+
+    60 keV:
+        Tre gaussiane (53, 57, 59.5 keV) + coda sinistra a 59.5 keV
+        + un solo step a 59.5 keV + fondo.
+        Gaussiana, coda e step condividono la sigma libera.
+
+    100 keV, data:
+        Tre gaussiane (99, 101, 103 keV), ciascuna con sigma libera,
+        + due step di uguale altezza + fondo.
+
+    100 keV, MC:
+        Due gaussiane (99, 103 keV), ciascuna con sigma libera,
+        + un solo step a 103 keV + fondo.
+
+    Continuo:
+        B = fondo a destra, in counts/keV.
+        S = incremento relativo, adimensionale.
+        Altezza di ogni step = B*S.
+
+    Per MC pesato:
+        variance = somma dei pesi² per bin.
+
+    Non viene sottratto alcun background.
+    """
+
+    region = str(region)
+    sample = str(sample).lower()
+
+    if region not in ("60", "100"):
+        raise ValueError("region deve essere '60' oppure '100'.")
+
+    if sample not in ("data", "mc"):
+        raise ValueError("sample deve essere 'data' oppure 'MC'.")
+
+    counts = np.asarray(counts, dtype=float)
+    bins = np.asarray(bins, dtype=float)
+
+    if (
+        counts.ndim != 1
+        or bins.ndim != 1
+        or counts.size == 0
+        or bins.size != counts.size + 1
+    ):
+        raise ValueError("Dimensioni dell'istogramma non valide.")
+
+    if not np.isfinite(counts).all() or np.any(counts < 0):
+        raise ValueError("Servono conteggi finiti e non negativi.")
+
+    if not np.isfinite(bins).all() or np.any(np.diff(bins) <= 0):
+        raise ValueError("Bordi dei bin non validi.")
+
+    # ========================================================
+    # VARIANCE
+    # ========================================================
+
+    if variance is None:
+        if sample == "mc":
+            raise ValueError(
+                "Per MC specifica variance: counts per MC non "
+                "pesato, oppure somma dei pesi² per MC pesato."
+            )
+
+        variance = counts.copy()
+
+    variance = np.asarray(variance, dtype=float)
+
+    if variance.shape != counts.shape:
+        raise ValueError(
+            f"Shape diverse: counts={counts.shape}, "
+            f"variance={variance.shape}."
+        )
+
+    if not np.isfinite(variance).all() or np.any(variance < 0):
+        raise ValueError("Varianze non finite o negative.")
+
+    invalid = (counts > 0) & (variance == 0)
+
+    if np.any(invalid):
+        raise ValueError(
+            f"{np.count_nonzero(invalid)} bin hanno conteggi "
+            "positivi ma varianza zero."
+        )
+
+    # ========================================================
+    # FIT WINDOW
+    # ========================================================
+
+    if fit_range is None:
+        fit_range = (
+            (52.0, 62)
+            if region == "60"
+            else (97.5, 104.5)
+        )
+
+    xmin, xmax = fit_range
+
+    if not np.isfinite([xmin, xmax]).all() or xmin >= xmax:
+        raise ValueError("Finestra di fit non valida.")
+
+    selected = np.flatnonzero(
+        (bins[:-1] >= xmin - 1e-9)
+        & (bins[1:] <= xmax + 1e-9)
+    )
+
+    if selected.size == 0:
+        raise ValueError("Nessun bin nella finestra di fit.")
+
+    first = selected[0]
+    last = selected[-1] + 1
+
+    edges = bins[first:last + 1]
+    y = counts[first:last]
+    var = variance[first:last]
+
+    widths = np.diff(edges)
+
+    if not np.allclose(widths, widths[0]):
+        raise ValueError("Servono bin uniformi.")
+
+    width = builtins.float(widths[0])
+    centers = (edges[:-1] + edges[1:]) / 2
+
+    background_guess = builtins.float(
+        np.maximum(np.percentile(y / width, 10), 1e-3)
+    )
+
+    # ========================================================
+    # HELPERS
+    # ========================================================
+
+    def initial_sigma(energy):
+        # Solo valore iniziale: sigma sarà libera nel fit.
+        sigma = builtins.float((sigma_guess(energy) if sigma_guess is not None else 0.30))
+
+        if not np.isfinite(sigma) or sigma <= 0:
+            raise ValueError(
+                f"Sigma iniziale non valida a {energy:g} keV: "
+                f"{sigma}"
+            )
+
+        return sigma
+
+    def area_guess(mu, sigma):
+        index = np.argmin(np.abs(centers - mu))
+
+        height = np.maximum(
+            y[index] / width - background_guess,
+            1.0,
+        )
+
+        return height * np.sqrt(2 * np.pi) * sigma
+
+    def step_density(x, mu, sigma, background, relative_step):
+        """
+        Componente dello step in counts/keV.
+
+        A sinistra tende a B*S.
+        A destra tende a zero.
+        """
+        return (
+            background
+            * relative_step
+            * 0.5
+            * erfc((x - mu) / (np.sqrt(2) * sigma))
+        )
+
+    # ========================================================
+    # 60 keV — DATA AND MC
+    # ========================================================
+
+    if region == "60":
+        sigma60 = initial_sigma(59.5)
+        sigma57 = initial_sigma(57.0)
+        sigma53 = initial_sigma(53.5)
+
+        # Mantiene gli indici dei parametri originali; aggiunge i nuovi picchi.
+        names = [
+            "N60", "mu60", "sigma60",
+            "N60_tail", "tau60", "B60", "S60",
+            "N57", "mu57", "sigma57",
+            "N53", "mu53", "sigma53",
+        ]
+
+        area = area_guess(59.5, sigma60)
+        p0 = [
+            area, 59.5, sigma60,
+            area * 0.1, 1.0, background_guess, 0.5,
+            area_guess(57.0, sigma57), 57.0, sigma57,
+            area_guess(53.0, sigma53), 53.0, sigma53,
+        ]
+
+        limits = [
+            (0, None), (58.8, 60.3), (1e-6, None),
+            (0, None), (0.02, 10), (0, None), (0, None),
+            (0, None), (56.5, 57.5), (1e-6, None),
+            (0, None), (52.5, 56.0), (1e-6, None),
+        ]
+
+        def density(x, p):
+            x = np.asarray(x, dtype=float)
+            (
+                n, mu, sigma, nt, tau, bg, step,
+                n57, m57, s57, n53, m53, s53,
+            ) = p
+
+            out = {
+                "gaussian_60": n * pgf.gaussian.get_pdf(x, mu, sigma),
+                "gaussian_57": n57 * pgf.gaussian.get_pdf(x, m57, s57),
+                "gaussian_53": n53 * pgf.gaussian.get_pdf(x, m53, s53),
+                "tail": nt * pgf.exgauss.get_pdf(x, mu, sigma, tau),
+                "step_60": step_density(x, mu, sigma, bg, step),
+                "background": np.full_like(x, bg),
+            }
+            out["total"] = builtins.sum(out.values())
+            return out
+
+        def model(
+            x,
+            N60, mu60, sigma60,
+            N60_tail, tau60, B60, S60,
+            N57, mu57, sigma57,
+            N53, mu53, sigma53,
+        ):
+            return width * density(
+                x,
+                (
+                    N60, mu60, sigma60,
+                    N60_tail, tau60, B60, S60,
+                    N57, mu57, sigma57,
+                    N53, mu53, sigma53,
+                ),
+            )["total"]
+
+        area_indices = {"60": 0, "57": 7, "53": 10}
+        sigma_indices = {"60": 2, "57": 9, "53": 12}
+        sigma_energies = {"60": 59.5, "57": 57.0, "53": 53.0}
+
+
+    
+    # ========================================================
+    # 100 keV — DATA
+    # ========================================================
+
+    elif sample == "data":
+        small_mu = 100.5 if detector == "V08682A" else 101.0
+
+        sigma99 = initial_sigma(99.0)
+        sigma101 = initial_sigma(small_mu)
+        sigma103 = initial_sigma(103.0)
+
+        names = [
+            "N99", "mu99", "sigma99",
+            "N103", "mu103", "sigma103",
+            "N101", "mu101", "sigma101",
+            "B100", "S100",
+        ]
+
+        p0 = [
+            area_guess(99.0, sigma99), 99.0, sigma99,
+            area_guess(103.0, sigma103), 103.0, sigma103,
+            area_guess(small_mu, sigma101) * 0.1,
+            small_mu, sigma101,
+            background_guess, 0.5,
+        ]
+
+        limits = [
+            (0, None), (98.5, 99.5), (1e-6, None),
+            (0, None), (102.5, 103.5), (1e-6, None),
+            (0, None), (100.0, 101.6), (1e-6, None),
+            (0, None), (0, None),
+        ]
+
+        def density(x, p):
+            x = np.asarray(x, dtype=float)
+
+            (
+                n99, m99, s99,
+                n103, m103, s103,
+                n101, m101, s101,
+                bg, step,
+            ) = p
+
+            out = {
+                "gaussian_99": (
+                    n99 * pgf.gaussian.get_pdf(x, m99, s99)
+                ),
+                "gaussian_103": (
+                    n103 * pgf.gaussian.get_pdf(x, m103, s103)
+                ),
+                "gaussian_101": (
+                    n101 * pgf.gaussian.get_pdf(x, m101, s101)
+                ),
+                "step_99": step_density(
+                    x, m99, s99, bg, step
+                ),
+                "step_103": step_density(
+                    x, m103, s103, bg, step
+                ),
+                "background": np.full_like(x, bg),
+            }
+
+            out["total"] = builtins.sum(out.values())
+            return out
+
+        def model(
+            x,
+            N99, mu99, sigma99,
+            N103, mu103, sigma103,
+            N101, mu101, sigma101,
+            B100, S100,
+        ):
+            return width * density(
+                x,
+                (
+                    N99, mu99, sigma99,
+                    N103, mu103, sigma103,
+                    N101, mu101, sigma101,
+                    B100, S100,
+                ),
+            )["total"]
+
+        area_indices = {"99": 0, "103": 3, "101": 6}
+        sigma_indices = {"99": 2, "103": 5, "101": 8}
+
+        sigma_energies = {
+            "99": 99.0,
+            "103": 103.0,
+            "101": small_mu,
+        }
+
+    # ========================================================
+    # 100 keV — MC
+    # ========================================================
+
+    else:
+        sigma99 = initial_sigma(99.0)
+        sigma103 = initial_sigma(103.0)
+
+        names = [
+            "N99", "mu99", "sigma99",
+            "N103", "mu103", "sigma103",
+            "B100", "S100",
+        ]
+
+        p0 = [
+            area_guess(99.0, sigma99), 99.0, sigma99,
+            area_guess(103.0, sigma103), 103.0, sigma103,
+            background_guess, 0.5,
+        ]
+
+        limits = [
+            (0, None), (98.0, 100.0), (1e-6, None),
+            (0, None), (102.0, 104.0), (1e-6, None),
+            (0, None), (0, None),
+        ]
+
+        def density(x, p):
+            x = np.asarray(x, dtype=float)
+
+            (
+                n99, m99, s99,
+                n103, m103, s103,
+                bg, step,
+            ) = p
+
+            out = {
+                "gaussian_99": (
+                    n99 * pgf.gaussian.get_pdf(x, m99, s99)
+                ),
+                "gaussian_103": (
+                    n103 * pgf.gaussian.get_pdf(x, m103, s103)
+                ),
+                "step_103": step_density(
+                    x, m103, s103, bg, step
+                ),
+                "background": np.full_like(x, bg),
+            }
+
+            out["total"] = builtins.sum(out.values())
+            return out
+
+        def model(
+            x,
+            N99, mu99, sigma99,
+            N103, mu103, sigma103,
+            B100, S100,
+        ):
+            return width * density(
+                x,
+                (
+                    N99, mu99, sigma99,
+                    N103, mu103, sigma103,
+                    B100, S100,
+                ),
+            )["total"]
+
+        area_indices = {"99": 0, "103": 3}
+        sigma_indices = {"99": 2, "103": 5}
+        sigma_energies = {"99": 99.0, "103": 103.0}
+
+    # ========================================================
+    # FIT WITH PYGAMA
+    # ========================================================
+
+    used = var > 0
+    n_parameters = len(p0)
+
+    if np.count_nonzero(used) <= n_parameters:
+        raise ValueError("Troppi pochi bin con varianza positiva.")
+
+    coefficients, fit_errors, cov = pgb.fit_binned(
+        func=model,
+        hist=y,
+        bins=edges,
+        var=var,
+        guess=np.asarray(p0, dtype=float),
+        cost_func="Least Squares",
+        extended=True,
+        bounds=dict(zip(names, limits)),
+    )
+
+    parameters = np.asarray(list(coefficients), dtype=float)
+    errors = np.asarray(list(fit_errors), dtype=float)
+
+    covariance = (
+        np.asarray(cov, dtype=float)
+        if cov is not None
+        else np.full((n_parameters, n_parameters), np.nan)
+    )
+
+    expected = model(centers, *parameters)
+
+    if (
+        not np.isfinite(parameters).all()
+        or not np.isfinite(expected).all()
+        or np.any(expected < 0)
+    ):
+        raise RuntimeError("Risultato del fit non valido.")
+
+    residuals = np.full_like(y, np.nan)
+
+    residuals[used] = (
+        (y[used] - expected[used]) / np.sqrt(var[used])
+    )
+
+    chi_square = builtins.float(
+        np.sum(residuals[used] ** 2)
+    )
+
+    ndof = int(np.count_nonzero(used) - n_parameters)
+    p_value = (
+        builtins.float(chi2.sf(chi_square, ndof))
+        if ndof > 0
+        else np.nan
+    )
+
+    active_mask = np.zeros(n_parameters, dtype=int)
+
+    for index, (lower, upper) in enumerate(limits):
+        if lower is not None and np.isclose(
+            parameters[index],
+            lower,
+            atol=1e-7,
+            rtol=1e-5,
+        ):
+            active_mask[index] = -1
+
+        if upper is not None and np.isclose(
+            parameters[index],
+            upper,
+            atol=1e-7,
+            rtol=1e-5,
+        ):
+            active_mask[index] = 1
+
+    # ========================================================
+    # BACKGROUND LEVELS AND PROPAGATED ERRORS
+    # ========================================================
+
+    background_name = "B60" if region == "60" else "B100"
+    step_name = "S60" if region == "60" else "S100"
+
+    index_b = names.index(background_name)
+    index_s = names.index(step_name)
+
+    b_value = parameters[index_b]
+    s_value = parameters[index_s]
+
+    def derived_error(gradient):
+        if not np.isfinite(covariance).all():
+            return None
+
+        variance_value = builtins.float(
+            gradient @ covariance @ gradient
+        )
+
+        if variance_value < 0:
+            return None
+
+        return builtins.float(np.sqrt(variance_value))
+
+    gradient_step = np.zeros(n_parameters)
+    gradient_step[index_b] = s_value
+    gradient_step[index_s] = b_value
+
+    gradient_right = np.zeros(n_parameters)
+    gradient_right[index_b] = 1.0
+
+    number_of_steps = (
+        2 if region == "100" and sample == "data" else 1
+    )
+
+    gradient_left = np.zeros(n_parameters)
+    gradient_left[index_b] = 1.0 + number_of_steps * s_value
+    gradient_left[index_s] = number_of_steps * b_value
+
+    background_levels = {
+        "right": {
+            "value": b_value,
+            "error": derived_error(gradient_right),
+        },
+        "step_height": {
+            "value": b_value * s_value,
+            "error": derived_error(gradient_step),
+        },
+        "left": {
+            "value": b_value * (1.0 + number_of_steps * s_value),
+            "error": derived_error(gradient_left),
+        },
+    }
+
+    if number_of_steps == 2:
+        gradient_middle = np.zeros(n_parameters)
+        gradient_middle[index_b] = 1.0 + s_value
+        gradient_middle[index_s] = b_value
+
+        background_levels["between_peaks"] = {
+            "value": b_value * (1.0 + s_value),
+            "error": derived_error(gradient_middle),
+        }
+
+    # ========================================================
+    # RESULT DICTIONARY
+    # ========================================================
+
+    result = {
+        "region": region,
+        "sample": sample,
+        "parameter_names": names,
+        "parameter_order": names,
+        "parameters": parameters,
+        "errors": errors,
+        "covariance": covariance,
+
+        "area_indices": area_indices,
+
+        "areas": {
+            label: {
+                "value": parameters[index],
+                "error": errors[index],
+            }
+            for label, index in area_indices.items()
+        },
+
+        "fixed_sigmas": {},
+        "sigma_indices": sigma_indices,
+
+        "sigmas": {
+            label: {
+                "value": parameters[index],
+                "error": errors[index],
+                "fixed": False,
+            }
+            for label, index in sigma_indices.items()
+        },
+
+        "sigma_reference_energies_keV": sigma_energies,
+
+        "fwhm_peaks": {
+            label: {
+                "value": 2.354820045 * parameters[index],
+                "error": 2.354820045 * errors[index],
+                "fixed": False,
+            }
+            for label, index in sigma_indices.items()
+        },
+
+        "background_levels": background_levels,
+        "background_units": "counts/keV",
+        "step_parameter_definition": (
+            "S is dimensionless; step height = B*S"
+        ),
+
+        "edges": edges,
+        "counts": y,
+        "variance": var,
+
+        "components": {
+            key: value * width
+            for key, value in density(centers, parameters).items()
+        },
+
+        "residuals": residuals,
+        "chi_square": chi_square,
+        "ndof": ndof,
+        "reduced_chi_square": chi_square / ndof,
+        "p_value": p_value,
+        "at_bounds": bool(np.any(active_mask)),
+        "active_mask": active_mask,
+        "figure": None,
+    }
+
+    result["evaluate_density"] = lambda values: density(np.asarray(values, float), parameters)
+
+    # ========================================================
+    # PRINT RESULTS
+    # ========================================================
+
+    print(f"\n{sample.upper()} — regione {region} keV")
+
+    for name, value, error in zip(names, parameters, errors):
+        print(f"{name:12s} = {value:.6g} ± {error:.3g}")
+
+    print("\nLivelli asintotici del continuo:")
+
+    for name, item in background_levels.items():
+        value = item["value"]
+        error = item["error"]
+
+        if error is None:
+            print(f"{name:15s} = {value:.6g} counts/keV")
+        else:
+            print(
+                f"{name:15s} = "
+                f"{value:.6g} ± {error:.3g} counts/keV"
+            )
+
+    print(f"\nChi² / ndof = {chi_square:.2f} / {ndof}")
+    print(f"Chi² ridotto = {chi_square / ndof:.3f}")
+    print(f"p-value = {p_value:.4g}")
+
+    if result["at_bounds"]:
+        for name, value, (lower, upper), status in zip(
+            names, parameters, limits, active_mask
+        ):
+            if status == 0:
+                continue
+    
+            side, bound = ("inferiore", lower) if status < 0 else ("superiore", upper)
+    
+            print(
+                f"Vicino al limite {side}: {name} = {value:.10g} "
+                f"(limite {bound:.10g}, distanza {abs(value - bound):.3g})"
+            )
+
+        for i, status in enumerate(active_mask):
+            if status == 0:
+                continue
+        
+            lower, upper = limits[i]
+            side, bound = ("inferiore", lower) if status < 0 else ("superiore", upper)
+        
+            print(
+                f"Attenzione: {names[i]} = {parameters[i]:.10g} "
+                f"vicino al limite {side} ({bound:g}); "
+                f"distanza = {abs(parameters[i] - bound):.3g}"
+            )
+
+    # ========================================================
+    # OPTIONAL PLOT
+    # ========================================================
+
+    if plot:
+        fig, (ax, ax_res) = plt.subplots(
+            2,
+            1,
+            figsize=(4, 4),
+            sharex=True,
+            height_ratios=[3, 1],
+            layout="constrained",
+            dpi=200,
+        )
+
+        x = np.linspace(edges[0], edges[-1], 4000)
+        smooth = density(x, parameters)
+
+        ax.stairs(
+            y,
+            edges,
+            color="navy",
+            linewidth=0.8,
+            label=sample.upper(),
+            zorder=3,
+        )
+
+        styles = {
+            "total": ("Total fit", "darkorange", "-"),
+            "gaussian_60": (
+                "Gaussian 59.5 keV", "crimson", "--"
+            ),
+            "gaussian_57": ("Gaussian 57 keV", "purple", "--"),
+            "gaussian_53": ("Gaussian 53 keV", "teal", "--"),
+            "gaussian_99": (
+                "Gaussian 99 keV", "crimson", "--"
+            ),
+            "gaussian_101": (
+                "Gaussian 101 keV", "purple", "--"
+            ),
+            "gaussian_103": (
+                "Gaussian 103 keV", "green", "--"
+            ),
+            "tail": ("Left tail", "green", "--"),
+            "step_60": (
+                "Step contribution", "deepskyblue", ":"
+            ),
+            "step_99": (
+                "Step contribution at 99 keV", "deepskyblue", ":"
+            ),
+            "step_103": (
+                "Step contribution at 103 keV", "brown", ":"
+            ),
+            "background": (
+                "Right background B", "gray", "--"
+            ),
+        }
+
+        for key in ["total"] + [
+            key for key in smooth if key != "total"
+        ]:
+            label, color, linestyle = styles[key]
+            curve = smooth[key] * width
+
+            if log_scale:
+                curve = np.where(curve > 0, curve, np.nan)
+
+            ax.plot(
+                x,
+                curve,
+                color=color,
+                linestyle=linestyle,
+                linewidth=0.9,
+                label=label,
+            )
+
+        continuum = smooth["background"].copy()
+
+        for key, component in smooth.items():
+            if key.startswith("step_"):
+                continuum += component
+
+        continuum_curve = continuum * width
+
+        if log_scale:
+            continuum_curve = np.where(
+                continuum_curve > 0,
+                continuum_curve,
+                np.nan,
+            )
+
+        ax.plot(
+            x,
+            continuum_curve,
+            color="black",
+            linewidth=1.0,
+            linestyle="-.",
+            label="Continuum B + step(s)",
+        )
+
+        if log_scale:
+            ax.set_yscale("log")
+            positive = y[y > 0]
+
+            if positive.size:
+                ymax = np.maximum(
+                    y.max(),
+                    np.max(smooth["total"]) * width,
+                )
+
+                ax.set_ylim(10, ymax * 3)
+
+        text_lines = [
+            rf"$N_{{{label}}}={parameters[index]:.4g}"
+            rf"\pm{errors[index]:.2g}$"
+            for label, index in area_indices.items()
+        ]
+
+        text_lines += [
+            rf"$\sigma_{{{label}}}={parameters[index]:.4f}"
+            rf"\pm{errors[index]:.4f}$ keV"
+            for label, index in sigma_indices.items()
+        ]
+
+        text_lines += [
+            rf"$\chi^2/\nu={chi_square:.1f}/{ndof}$",
+            rf"$p={p_value:.3g}$",
+        ]
+
+        ax.text(
+            0.98,
+            0.97,
+            "\n".join(text_lines),
+            transform=ax.transAxes,
+            ha="right",
+            va="top",
+            fontsize=5.5,
+            color="navy",
+            bbox={
+                "facecolor": "white",
+                "edgecolor": "none",
+                "alpha": 0.85,
+            },
+        )
+
+        ax.set_title(
+            f"{detector or ''} — "
+            f"{sample.upper()} — {region} keV",
+            fontsize=8,
+        )
+
+        ax.set_ylabel(f"Counts / {width:g} keV", fontsize=7)
+        ax.legend(frameon=False, fontsize=5, loc="upper left")
+
+        ax_res.axhline(
+            0,
+            color="gray",
+            linestyle="--",
+            linewidth=0.7,
+        )
+
+        ax_res.plot(
+            centers[used],
+            residuals[used],
+            ".",
+            color="navy",
+            markersize=3,
+        )
+
+        ax_res.set_ylabel("Fit\nresidual", fontsize=6)
+        ax_res.set_xlabel("Energy (keV)", fontsize=7)
+        ax_res.set_xlim(edges[0], edges[-1])
+
+        for axis in (ax, ax_res):
+            axis.tick_params(labelsize=6)
+
+        result["figure"] = fig
+        plt.show()
+
+    return result
+
 
 def fit_am100(counts, bins):
-    try:
-        resolution = load_counting_resolution(current_fit_detector)
-    except (OSError, ValueError, KeyError) as exc:
-        print(f"{current_fit_detector}: using 0.30 keV for initial sigmas: {exc}")
-        sigma_guess = None
-    else:
-        sigma_guess = lambda energy: extract_sigma(energy, resolution)
-
-    result = fit_am_peak_vale(
-        counts, bins, region="100", sample="data",
-        fit_range=fit_range100, detector=current_fit_detector, plot=False,
-        sigma_guess=sigma_guess,
-    )
-    if result["parameter_names"] != names100:
-        raise RuntimeError("Unexpected 99–103 keV parameter order")
-    cov = result["covariance"]
-    result["full_rank"] = bool(
-        np.isfinite(cov).all() and np.linalg.matrix_rank(cov) == len(names100)
-    )
-    expected = np.maximum(result["components"]["total"], 1e-12)
-    y = result["counts"]
-    result.update(
-        deviance=float(2 * np.sum(expected - y + xlogy(y, y / expected))),
-        fwhm=result["fwhm_peaks"]["99"]["value"],
-        fwhm_error=result["fwhm_peaks"]["99"]["error"],
-        fwhm_reference="99", nfev=None,
-        message="Pygama wrapper does not expose Minuit convergence status",
-        fit_method="fit_am_peak_vale / pygama fit_binned / Least Squares",
-    )
-    return result
+    return run_supplied_fit(counts, bins, "100")
 
 
 def discover_detectors():
@@ -1867,13 +2711,10 @@ def plot_two_regions(results, detector, run, meta, ratio):
         ax.stairs(result["counts"], edges, color="navy", linewidth=.8, label="Data (QC)")
         # Smooth curves evaluated with the SAME midpoint convention as the fit.
         smooth_x = np.linspace(edges[0], edges[-1], 3000)
-        if region == "100":
-            smooth = result["evaluate_density"](smooth_x)
-        else:
-            smooth = density60(smooth_x, result["parameters"], edges[0], edges[-1])
+        smooth = result["evaluate_density"](smooth_x)
         for key, values in result["components"].items():
             curve = smooth[key] * widths[0]
-            ax.plot(smooth_x, np.where(curve > 0, curve, np.nan), color=colors[key],
+            ax.plot(smooth_x, np.where(curve > 0, curve, np.nan), color=colors.get(key, {"gaussian_60": "crimson", "step_60": "purple"}.get(key, "gray")),
                       linestyle="-" if key == "total" else "--", linewidth=.9,
                       label=key.replace("_", " "))
         ax.set_yscale("log")
@@ -1944,27 +2785,35 @@ def calculate_odlf(counts, bins, peak60, fit60=None):
     sp = signal["counts"]-scale*background["counts"]
     s, b = signal["counts"], background["counts"]
     total = s + b
-    variance = (1 + scale)**2 * (s / total) * b if total > 0 else 0.0
+    variance = s + scale**2 * b
     result = dict(
         definition="[N(35–40 keV) − scale*N(77–82 keV)] / N60",
         windows=windows, background_scale=float(scale),
         SP_net=dict(value=float(sp), error=float(np.sqrt(variance))),
         N60_net=None, ratio=dict(value=None, error=None),
-        uncertainty_method="Conditional binomial SP variance at fixed S+B; delta method; independent N60",
+        uncertainty_method="Independent Poisson windows; delta method; independent N60; fixed windows",
         check_counts=bool(sp <= 0),
     )
     result["ratio_fit"] = dict(value=None, error=None)
+    result["N60_fit"] = dict(value=None, error=None)
     if fit60 is not None:
-        i = names60.index("N60")
+        parameter_names = fit60.get("parameter_names", fit60.get("parameter_order", names60))
+        i = list(parameter_names).index("N60")
         n_fit = float(fit60["parameters"][i])
-        e_fit = float(fit60["errors"][i])
+        covariance = fit60.get("covariance")
+        if covariance is not None:
+            var_fit = float(np.asarray(covariance)[i, i])
+        else:
+            error_fit = float(fit60["errors"][i])
+            var_fit = error_fit**2 if np.isfinite(error_fit) and error_fit >= 0 else np.nan
+        valid_variance = np.isfinite(var_fit) and var_fit >= 0
+        result["N60_fit"] = dict(value=n_fit if np.isfinite(n_fit) else None,
+                                 error=float(np.sqrt(var_fit)) if valid_variance else None)
         if np.isfinite(n_fit) and n_fit > 0:
-            r_fit = sp / n_fit
-            result["ratio_fit"]["value"] = float(r_fit)
-            if np.isfinite(e_fit) and e_fit >= 0:
-                result["ratio_fit"]["error"] = float(
-                    np.hypot(np.sqrt(variance) / n_fit, r_fit * e_fit / n_fit)
-                )
+            result["ratio_fit"]["value"] = float(sp/n_fit)
+            if valid_variance:
+                result["ratio_fit"]["error"] = float(np.sqrt(
+                    variance/n_fit**2 + sp**2*var_fit/n_fit**4))
     if not peak60 or peak60.get("value") is None:
         return result
     n = float(peak60["value"])
@@ -1979,6 +2828,7 @@ def calculate_odlf(counts, bins, peak60, fit60=None):
         if valid_error:
             result["ratio"]["error"] = float(np.sqrt(variance/n**2+sp**2*float(e)**2/n**4))
     return result
+
 
 
 def plot_odlf_windows(counts, bins, result, detector, run, meta):
@@ -2170,6 +3020,8 @@ def main():
             sp, odlf = dlf.get("SP_net") or {}, dlf.get("ratio") or {}
             row["SP_net"] = sp.get("value")
             row["SP_net_error"] = sp.get("error")
+            row["SP_N60_fit"] = (dlf.get("ratio_fit") or {}).get("value")
+            row["SP_N60_fit_error"] = (dlf.get("ratio_fit") or {}).get("error")
             row["O_DLF"] = odlf.get("value")
             row["O_DLF_error"] = odlf.get("error")
             row["errors"] = " | ".join(record["errors"])

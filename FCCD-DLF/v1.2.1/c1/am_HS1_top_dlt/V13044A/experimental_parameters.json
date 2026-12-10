@@ -1,0 +1,121 @@
+{
+  "detector": "V13044A",
+  "run": "run0003",
+  "background_run": "run0002",
+  "background_available": true,
+  "card": "efb3",
+  "N60_fit": {
+    "value": 1105976.79990353,
+    "error": 3661.2140559523364
+  },
+  "N99_plus_N103_fit": {
+    "value": 47055.78280317713,
+    "error": 417.4237470207976
+  },
+  "OAm_fit": {
+    "value": 23.503525688427317,
+    "error": 0.22254036889322798
+  },
+  "cov_N99_N103": 8675.25580075868,
+  "SP_net": {
+    "value": 82956.14285714286,
+    "error": 419.45783763212773
+  },
+  "N60_counting": {
+    "value": 1186313.1428571425,
+    "error": 1154.5818750190256,
+    "window_counts": 1217036.1428571425,
+    "sideband_counts": 30722.999999999996,
+    "sideband_scale": 1.0,
+    "selected_energy_range": [
+      58.5,
+      60.5
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.06992769435003432,
+    "error": 0.0003600713084924242
+  },
+  "SP_window_keV": [
+    35,
+    40
+  ],
+  "SP_sideband_keV": null,
+  "N60_nominal_window_keV": [
+    58.45885049697092,
+    60.54114950302908
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 0.0,
+      "error": 0.0
+    },
+    "N60_counting": {
+      "value": 1186920.0,
+      "error": 1134.159600761727,
+      "window_counts": 1236619.0,
+      "sideband_counts": 49699.0,
+      "sideband_scale": 1.0,
+      "selected_energy_range": [
+        58.5,
+        60.5
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 0.0,
+      "error": 0.0
+    },
+    "SP_window_keV": [
+      35,
+      40
+    ],
+    "SP_sideband_keV": null,
+    "N60_nominal_window_keV": [
+      58.45885049697092,
+      60.54114950302908
+    ]
+  },
+  "AoE_shift": -0.06992769435003432,
+  "AoE_relative_shift_percent": 100.0,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": -0.06992769435003432,
+    "relative_shift_percent": 100.0,
+    "with_AoE": {
+      "SP_net": {
+        "value": 0.0,
+        "error": 0.0
+      },
+      "N60_counting": {
+        "value": 1186920.0,
+        "error": 1134.159600761727,
+        "window_counts": 1236619.0,
+        "sideband_counts": 49699.0,
+        "sideband_scale": 1.0,
+        "selected_energy_range": [
+          58.5,
+          60.5
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 0.0,
+        "error": 0.0
+      },
+      "SP_window_keV": [
+        35,
+        40
+      ],
+      "SP_sideband_keV": null,
+      "N60_nominal_window_keV": [
+        58.45885049697092,
+        60.54114950302908
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source minus alpha*background WITHOUT QC",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

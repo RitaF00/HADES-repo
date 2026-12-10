@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "detector": "V14618A",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measure": "am_HS1_top_dlt",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/FCCD-DLF/v1.2.1/c1/am_HS6_top_dlt/V14618A/FCCD_DLF_results.json'"
+}

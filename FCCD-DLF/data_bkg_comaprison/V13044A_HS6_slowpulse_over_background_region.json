@@ -1,0 +1,17 @@
+{
+  "detector": "V13044A",
+  "measure": "am_HS6_top_dlt",
+  "label": "HS6",
+  "background_run": "run0001",
+  "slow_pulse_region_keV": [
+    35.0,
+    40.0
+  ],
+  "background_region_keV": [
+    77.0,
+    82.0
+  ],
+  "background_counts_slow_pulse": 8119,
+  "background_counts_region": 11672,
+  "ratio_slow_pulse_over_background_region": 0.6955962988348183
+}

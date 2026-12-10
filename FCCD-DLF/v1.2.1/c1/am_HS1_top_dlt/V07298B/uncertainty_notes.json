@@ -1,0 +1,10 @@
+[
+  "MC scan points reuse the same events. Their full cross-point covariance is not propagated; exponential parameter covariance uses diagonal MC errors.",
+  "Pointwise MC statistical bands interpolate relative node errors, as in notebook.",
+  "Setup percentages adopted from reference; transfer to SP/N60 is an assumption, not re-evaluated.",
+  "Fixed-FCCD and direct DLF systematic components are combined in quadrature; shared nuisance correlations and same-data cross-observable correlations are not modeled.",
+  "A/E shift is recorded for diagnostics only and excluded from DLF uncertainties pending cut validation.",
+  "Calibration, energy resolution and live times treated as fixed; no additional uncertainty assigned.",
+  "MC generated during this run using the configured per-line primary counts and angular apertures.",
+  "Additional saved calibration applies only to background; background nominal has no QC."
+]

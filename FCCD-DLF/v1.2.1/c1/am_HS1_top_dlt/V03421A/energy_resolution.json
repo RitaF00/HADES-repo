@@ -1,0 +1,10 @@
+{
+  "parameters": {
+    "a": 0.3189950055773933,
+    "b": 0.0018360012080471015,
+    "c": 2.590432547123784e-08
+  },
+  "source": "/global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/par/hit/V03421A/c1/am_HS1_lat_dlt/char_data-V03421A-am_HS1_lat_dlt-r001-20240324T201613Z-par_hit.yaml",
+  "selection": "First sorted HS1 lateral YAML, as in notebook",
+  "model": "FWHM=sqrt(a+b*E+c*E^2); sigma=FWHM/2.355"
+}

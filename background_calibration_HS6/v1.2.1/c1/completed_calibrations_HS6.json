@@ -1,0 +1,223 @@
+[
+    {
+        "detector": "V03421A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.10446219094296794,
+            0.9998446246548792,
+            1.381709120235002e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V03421A/run0001/V03421A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V03422A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.13198474393516335,
+            0.9995467141153854,
+            1.33808402340526e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V03422A/run0001/V03422A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V06643A",
+        "run": "run0002",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            0.2539210199631725,
+            0.9995806182617951,
+            1.7844074732803446e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V06643A/run0002/V06643A_bkg_run0002_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V07298B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.08681906343645096,
+            0.9994807474499255,
+            1.6789372872875078e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V07298B/run0001/V07298B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V07302A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            0.15698975292866635,
+            0.9994322149554387,
+            1.5248941694089644e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V07302A/run0001/V07302A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V07302B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            -0.03990248369427718,
+            1.0003635837176754,
+            4.921300369942804e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V07302B/run0001/V07302B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V07647B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            0.3415772494865905,
+            0.9990787739427671,
+            2.639872645862316e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V07647B/run0001/V07647B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V10437B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.0394634795343336,
+            1.000213946753533,
+            -1.9952379187353256e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V10437B/run0001/V10437B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V10447B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.050239014128919735,
+            0.999602311113172,
+            9.951228632870924e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V10447B/run0001/V10447B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V10784A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.49662011519421867,
+            1.0012473192007874,
+            -3.8020354402083756e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V10784A/run0001/V10784A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V11925A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.08879814506735784,
+            1.000661886948981,
+            -9.265129910363894e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V11925A/run0001/V11925A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V11947B",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.05034918303954328,
+            1.0005131353694443,
+            -9.611003820410996e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V11947B/run0001/V11947B_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V13044A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.07697480825390812,
+            1.000640308263487,
+            -8.897947531422203e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V13044A/run0001/V13044A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V13049A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.13189184717475655,
+            0.9994638753149623,
+            1.45528586209986e-07
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V13049A/run0001/V13049A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V14618A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.04380939805128037,
+            0.9997344315492772,
+            9.227751438982695e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V14618A/run0001/V14618A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V14654A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb2",
+        "coefficients": [
+            -0.18814913848746073,
+            1.0010179083550086,
+            -4.213735903795638e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V14654A/run0001/V14654A_bkg_run0001_e_cal_HS6.npy"
+    },
+    {
+        "detector": "V14673A",
+        "run": "run0001",
+        "measurement": "am_HS6_top_dlt",
+        "measurement_run": "run0001",
+        "card_interface": "efb1",
+        "coefficients": [
+            0.05486246758619018,
+            0.9998418749045423,
+            8.705757878217131e-08
+        ],
+        "energy_path": "/global/cfs/projectdirs/m2676/users/ritaferi/HADES_DATA/background_calibration_HS6/v1.2.1/c1/V14673A/run0001/V14673A_bkg_run0001_e_cal_HS6.npy"
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "detector": "V13049A",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measure": "am_HS1_top_dlt",
+  "error": "FileNotFoundError: V13049A/am_HS1_top_dlt/run0003: no HIT files or ambiguous run."
+}

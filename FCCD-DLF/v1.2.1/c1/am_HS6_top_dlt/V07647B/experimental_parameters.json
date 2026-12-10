@@ -1,0 +1,166 @@
+{
+  "detector": "V07647B",
+  "run": "run0001",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb2",
+  "N60_fit": {
+    "value": 5344700.281103675,
+    "error": 22568.22690417796
+  },
+  "N99_plus_N103_fit": {
+    "value": 14622.474793843045,
+    "error": 166.03155181010916
+  },
+  "OAm_fit": {
+    "value": 365.51270263458554,
+    "error": 4.427920020232771
+  },
+  "cov_N99_N103": 1278.8714703474961,
+  "SP_net": {
+    "value": 484826.70588235295,
+    "error": 698.5930299203444,
+    "window_counts": 484826.70588235295,
+    "selected_energy_range": [
+      35.0,
+      40.0
+    ]
+  },
+  "N60_counting": {
+    "value": 6022156.470588238,
+    "error": 2651.55897033213,
+    "window_counts": 6500822.117647059,
+    "sideband_counts": 435150.58823529416,
+    "sideband_scale": 1.0999999999999943,
+    "selected_energy_range": [
+      58.400000000000006,
+      60.599999999999994
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.08050715856524325,
+    "error": 0.00012129878785446857
+  },
+  "SP_window_keV": [
+    35.0,
+    40.0
+  ],
+  "SP_sideband_keV": null,
+  "N60_nominal_window_keV": [
+    58.440207748226584,
+    60.559792251773416
+  ],
+  "N60_sidebands_keV": [
+    [
+      56.5,
+      57.5
+    ],
+    [
+      61.5,
+      62.5
+    ]
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 254741.11764705883,
+      "error": 505.49546423272835,
+      "window_counts": 254741.11764705883,
+      "selected_energy_range": [
+        35.0,
+        40.0
+      ]
+    },
+    "N60_counting": {
+      "value": 6044355.23529412,
+      "error": 2641.9847864763174,
+      "window_counts": 6488681.470588236,
+      "sideband_counts": 403932.94117647066,
+      "sideband_scale": 1.0999999999999943,
+      "selected_energy_range": [
+        58.400000000000006,
+        60.599999999999994
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 0.04214529221571522,
+      "error": 8.56358714716626e-05
+    },
+    "SP_window_keV": [
+      35.0,
+      40.0
+    ],
+    "SP_sideband_keV": null,
+    "N60_nominal_window_keV": [
+      58.440207748226584,
+      60.559792251773416
+    ],
+    "N60_sidebands_keV": [
+      [
+        56.5,
+        57.5
+      ],
+      [
+        61.5,
+        62.5
+      ]
+    ]
+  },
+  "AoE_shift": -0.03836186634952803,
+  "AoE_relative_shift_percent": 47.65025499991961,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": -0.03836186634952803,
+    "relative_shift_percent": 47.65025499991961,
+    "with_AoE": {
+      "SP_net": {
+        "value": 254741.11764705883,
+        "error": 505.49546423272835,
+        "window_counts": 254741.11764705883,
+        "selected_energy_range": [
+          35.0,
+          40.0
+        ]
+      },
+      "N60_counting": {
+        "value": 6044355.23529412,
+        "error": 2641.9847864763174,
+        "window_counts": 6488681.470588236,
+        "sideband_counts": 403932.94117647066,
+        "sideband_scale": 1.0999999999999943,
+        "selected_energy_range": [
+          58.400000000000006,
+          60.599999999999994
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 0.04214529221571522,
+        "error": 8.56358714716626e-05
+      },
+      "SP_window_keV": [
+        35.0,
+        40.0
+      ],
+      "SP_sideband_keV": null,
+      "N60_nominal_window_keV": [
+        58.440207748226584,
+        60.559792251773416
+      ],
+      "N60_sidebands_keV": [
+        [
+          56.5,
+          57.5
+        ],
+        [
+          61.5,
+          62.5
+        ]
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source minus live-time-scaled compatible background in 35-40 keV",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

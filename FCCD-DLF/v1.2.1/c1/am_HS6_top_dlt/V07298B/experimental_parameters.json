@@ -1,0 +1,166 @@
+{
+  "detector": "V07298B",
+  "run": "run0001",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb1",
+  "N60_fit": {
+    "value": 5746484.811991528,
+    "error": 5749.1683611314775
+  },
+  "N99_plus_N103_fit": {
+    "value": 14592.158088149536,
+    "error": 155.9211847104561
+  },
+  "OAm_fit": {
+    "value": 393.80637033108326,
+    "error": 4.226332854058659
+  },
+  "cov_N99_N103": 798.626733085645,
+  "SP_net": {
+    "value": 632147.0,
+    "error": 796.7678457367616,
+    "window_counts": 632147.0,
+    "selected_energy_range": [
+      35.0,
+      40.0
+    ]
+  },
+  "N60_counting": {
+    "value": 5945049.933333332,
+    "error": 2590.8242991158036,
+    "window_counts": 6347847.333333334,
+    "sideband_counts": 447552.6666666666,
+    "sideband_scale": 0.9000000000000057,
+    "selected_energy_range": [
+      58.599999999999994,
+      60.400000000000006
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.10633165525752974,
+    "error": 0.0001418069099134492
+  },
+  "SP_window_keV": [
+    35.0,
+    40.0
+  ],
+  "SP_sideband_keV": null,
+  "N60_nominal_window_keV": [
+    58.556940641936116,
+    60.443059358063884
+  ],
+  "N60_sidebands_keV": [
+    [
+      56.5,
+      57.5
+    ],
+    [
+      61.5,
+      62.5
+    ]
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 609558.6666666666,
+      "error": 781.5713516869574,
+      "window_counts": 609558.6666666666,
+      "selected_energy_range": [
+        35.0,
+        40.0
+      ]
+    },
+    "N60_counting": {
+      "value": 5867681.233333331,
+      "error": 2534.4877244831073,
+      "window_counts": 6159592.333333332,
+      "sideband_counts": 324345.6666666667,
+      "sideband_scale": 0.9000000000000057,
+      "selected_energy_range": [
+        58.599999999999994,
+        60.400000000000006
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 0.10388408000146024,
+      "error": 0.00014055439831276562
+    },
+    "SP_window_keV": [
+      35.0,
+      40.0
+    ],
+    "SP_sideband_keV": null,
+    "N60_nominal_window_keV": [
+      58.556940641936116,
+      60.443059358063884
+    ],
+    "N60_sidebands_keV": [
+      [
+        56.5,
+        57.5
+      ],
+      [
+        61.5,
+        62.5
+      ]
+    ]
+  },
+  "AoE_shift": -0.0024475752560695063,
+  "AoE_relative_shift_percent": 2.3018312375008234,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": -0.0024475752560695063,
+    "relative_shift_percent": 2.3018312375008234,
+    "with_AoE": {
+      "SP_net": {
+        "value": 609558.6666666666,
+        "error": 781.5713516869574,
+        "window_counts": 609558.6666666666,
+        "selected_energy_range": [
+          35.0,
+          40.0
+        ]
+      },
+      "N60_counting": {
+        "value": 5867681.233333331,
+        "error": 2534.4877244831073,
+        "window_counts": 6159592.333333332,
+        "sideband_counts": 324345.6666666667,
+        "sideband_scale": 0.9000000000000057,
+        "selected_energy_range": [
+          58.599999999999994,
+          60.400000000000006
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 0.10388408000146024,
+        "error": 0.00014055439831276562
+      },
+      "SP_window_keV": [
+        35.0,
+        40.0
+      ],
+      "SP_sideband_keV": null,
+      "N60_nominal_window_keV": [
+        58.556940641936116,
+        60.443059358063884
+      ],
+      "N60_sidebands_keV": [
+        [
+          56.5,
+          57.5
+        ],
+        [
+          61.5,
+          62.5
+        ]
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source minus live-time-scaled compatible background in 35-40 keV",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

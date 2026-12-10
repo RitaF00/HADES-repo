@@ -1,0 +1,17 @@
+{
+  "detector": "V11925A",
+  "measure": "am_HS6_top_dlt",
+  "label": "HS6",
+  "source_run": "run0001",
+  "background_run": "run0001",
+  "energy_window_keV": [
+    35.0,
+    40.0
+  ],
+  "background_live_time_scale": 0.3431372549019608,
+  "background_counts_raw": 10403,
+  "background_counts_scaled_to_source_live_time": 3569.656862745098,
+  "sample_counts": 964045,
+  "ratio_background_over_sample": 0.0037027907024517505,
+  "spectrum_selection": "before QC for both background and sample"
+}

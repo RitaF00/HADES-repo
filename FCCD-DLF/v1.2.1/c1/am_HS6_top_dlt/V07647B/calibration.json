@@ -1,0 +1,10 @@
+{
+  "coefficients": [
+    0.3329643445745205,
+    0.9993160443275483,
+    2.422601211159446e-08
+  ],
+  "source": "/global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/HS6_calibration/v1.2.1/c1/HS6_calibration_parameters.json",
+  "run": "run0001",
+  "input_field": "cuspEmax_ctc_cal"
+}

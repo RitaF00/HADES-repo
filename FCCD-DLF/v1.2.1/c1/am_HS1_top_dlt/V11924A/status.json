@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "detector": "V11924A",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measure": "am_HS1_top_dlt",
+  "error": "FileNotFoundError: /global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/hades-metadata/hardware/configuration/V11924A/c1/am_HS1_top_dlt[.yaml|.yml|.json] is not a valid file or directory"
+}

@@ -667,7 +667,7 @@
     "check_fit": true
   },
   "DLF": {
-    "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+    "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
     "windows": {
       "slow_pulse": {
         "requested_range_keV": [
@@ -735,8 +735,16 @@
       "value": 0.015925268443042314,
       "error": 0.0002255733211417554
     },
-    "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-    "check_counts": false
+    "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+    "check_counts": false,
+    "ratio_fit": {
+      "value": 0.017764002371803055,
+      "error": 0.00025416035496125653
+    },
+    "N60_fit": {
+      "value": 1611630.0482735268,
+      "error": 3478.094649324726
+    }
   },
   "status": "ok"
 }

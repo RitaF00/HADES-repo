@@ -30,7 +30,7 @@ from scipy.stats import exponnorm
 version = "v1.2.1"
 campaign = "c1"
 measure = "am_HS1_top_dlt"
-metadata_path = "/global/u2/r/ritaferi/HADES_DATA/hades-metadata"
+metadata_path = "/global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/hades-metadata"
 base_dir = Path(metadata_path).parent
 # None: discover every detector with data or cached spectra.
 #detectors = None
@@ -752,7 +752,7 @@ def plot_two_regions(results, detector, run, meta, ratio):
 # Actual DLF signal window remains 30–45 keV; 35–40 is shown for reference.
 # ============================================================
 
-def calculate_odlf(counts, bins, peak60):
+def calculate_odlf(counts, bins, peak60, fit60=None):
     counts, bins = np.asarray(counts, float), np.asarray(bins, float)
     if (counts.ndim != 1 or bins.ndim != 1 or bins.size != counts.size+1
             or not np.isfinite(counts).all() or np.any(counts < 0)
@@ -780,15 +780,37 @@ def calculate_odlf(counts, bins, peak60):
     signal, background = windows["slow_pulse"], windows["background"]
     scale = signal["width_keV"]/background["width_keV"]
     sp = signal["counts"]-scale*background["counts"]
-    variance = signal["counts"]+scale**2*background["counts"]
+    s, b = signal["counts"], background["counts"]
+    total = s + b
+    variance = s + scale**2 * b
     result = dict(
-        definition="[N(35–40 keV) − scale*N(80–85 keV)] / N60_net_counting",
+        definition="[N(35–40 keV) − scale*N(80–85 keV)] / N60",
         windows=windows, background_scale=float(scale),
         SP_net=dict(value=float(sp), error=float(np.sqrt(variance))),
         N60_net=None, ratio=dict(value=None, error=None),
-        uncertainty_method="Independent Poisson windows; delta method; fixed windows",
+        uncertainty_method="Independent Poisson windows; delta method; independent N60; fixed windows",
         check_counts=bool(sp <= 0),
     )
+    result["ratio_fit"] = dict(value=None, error=None)
+    result["N60_fit"] = dict(value=None, error=None)
+    if fit60 is not None:
+        parameter_names = fit60.get("parameter_names", fit60.get("parameter_order", names60))
+        i = list(parameter_names).index("N60")
+        n_fit = float(fit60["parameters"][i])
+        covariance = fit60.get("covariance")
+        if covariance is not None:
+            var_fit = float(np.asarray(covariance)[i, i])
+        else:
+            error_fit = float(fit60["errors"][i])
+            var_fit = error_fit**2 if np.isfinite(error_fit) and error_fit >= 0 else np.nan
+        valid_variance = np.isfinite(var_fit) and var_fit >= 0
+        result["N60_fit"] = dict(value=n_fit if np.isfinite(n_fit) else None,
+                                 error=float(np.sqrt(var_fit)) if valid_variance else None)
+        if np.isfinite(n_fit) and n_fit > 0:
+            result["ratio_fit"]["value"] = float(sp/n_fit)
+            if valid_variance:
+                result["ratio_fit"]["error"] = float(np.sqrt(
+                    variance/n_fit**2 + sp**2*var_fit/n_fit**4))
     if not peak60 or peak60.get("value") is None:
         return result
     n = float(peak60["value"])
@@ -803,6 +825,7 @@ def calculate_odlf(counts, bins, peak60):
         if valid_error:
             result["ratio"]["error"] = float(np.sqrt(variance/n**2+sp**2*float(e)**2/n**4))
     return result
+
 
 
 def plot_odlf_windows(counts, bins, result, detector, run, meta):
@@ -928,7 +951,7 @@ def main():
                 try:
                     cm = record.get("counting_method") or {}
                     peak60 = ((cm.get("60") or {}).get("peaks") or {}).get("N60")
-                    record["DLF"] = calculate_odlf(counts, bins, peak60)
+                    record["DLF"] = calculate_odlf(counts, bins, peak60, fits.get("60"))
                     fig = plot_odlf_windows(counts, bins, record["DLF"], detector, run, meta)
                     try:
                         fig.savefig(directory/"slow_pulse_windows.png", dpi=dpi, facecolor="white")
@@ -964,6 +987,8 @@ def main():
             sp, odlf = dlf.get("SP_net") or {}, dlf.get("ratio") or {}
             row["SP_net"] = sp.get("value")
             row["SP_net_error"] = sp.get("error")
+            row["SP_N60_fit"] = (dlf.get("ratio_fit") or {}).get("value")
+            row["SP_N60_fit_error"] = (dlf.get("ratio_fit") or {}).get("error")
             row["O_DLF"] = odlf.get("value")
             row["O_DLF_error"] = odlf.get("error")
             row["errors"] = " | ".join(record["errors"])

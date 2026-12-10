@@ -1,0 +1,17 @@
+{
+  "detector": "V10437B",
+  "measure": "am_HS1_top_dlt",
+  "label": "HS1",
+  "background_run": "run0002",
+  "slow_pulse_region_keV": [
+    35.0,
+    40.0
+  ],
+  "background_region_keV": [
+    80.0,
+    85.0
+  ],
+  "background_counts_slow_pulse": 66451,
+  "background_counts_region": 126628,
+  "ratio_slow_pulse_over_background_region": 0.5247733518653063
+}

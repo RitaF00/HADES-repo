@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "detector": "V14618A",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measure": "am_HS6_top_dlt",
+  "error": "KeyError: 'V14618A'"
+}

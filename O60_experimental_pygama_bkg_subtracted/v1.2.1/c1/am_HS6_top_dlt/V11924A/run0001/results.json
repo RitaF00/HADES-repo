@@ -1,0 +1,31 @@
+{
+  "detector": "V11924A",
+  "run": "run0001",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measurement": "am_HS6_top_dlt",
+  "errors": [
+    "Histogram: FileNotFoundError: /global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/hades-metadata/hardware/configuration/V11924A/c1/bkg[.yaml|.json|.yml] is not a valid file or directory"
+  ],
+  "qc_applied": true,
+  "qc_selection": "~is_discharge & is_valid_cal",
+  "counting_method": null,
+  "metadata": {
+    "source_position": {
+      "phi_in_deg": 0.0,
+      "r_in_mm": 0.0,
+      "z_in_mm": 19.8
+    },
+    "live_time_s": 21600,
+    "high_voltage_V": 4000
+  },
+  "ratio_counting": null,
+  "ratio": {
+    "value": null,
+    "error": null,
+    "definition": "N60 / (N99 + N103)",
+    "uncertainty_method": "Delta method; includes Cov(N99,N103); disjoint fit windows"
+  },
+  "DLF": null,
+  "status": "incomplete"
+}

@@ -1,0 +1,28 @@
+{
+  "detector": "V11924A",
+  "run": "run0001",
+  "version": "v1.2.1",
+  "campaign": "c1",
+  "measurement": "am_HS1_top_dlt",
+  "errors": [
+    "Metadata unavailable: /global/cfs/cdirs/m2676/users/ritaferi/HADES_DATA/hades-metadata/hardware/configuration/V11924A/c1/am_HS1_top_dlt[.yml|.yaml|.json] is not a valid file or directory",
+    "Histogram: FileNotFoundError: Nessun file LH5 per V11924A/run0001: /global/cfs/cdirs/m2676/data/teststands/hades/prodenv/ref/v1.2.1/generated/tier/hit/V11924A/c1/am_HS1_top_dlt"
+  ],
+  "qc_applied": true,
+  "qc_selection": "~is_discharge & (is_valid_cal == 1) & isfinite(energy)",
+  "counting_method": null,
+  "metadata": {
+    "source_position": {},
+    "live_time_s": null,
+    "high_voltage_V": null
+  },
+  "ratio_counting": null,
+  "ratio": {
+    "value": null,
+    "error": null,
+    "definition": "N60 / (N99 + N103)",
+    "uncertainty_method": "Delta method; includes Cov(N99,N103); disjoint fit windows"
+  },
+  "DLF": null,
+  "status": "incomplete"
+}

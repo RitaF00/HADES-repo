@@ -669,7 +669,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -737,8 +737,16 @@
           "value": 0.06881174280183758,
           "error": 0.0004102632157509262
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07421041144574037,
+          "error": 0.0004883189839669543
+        },
+        "N60_fit": {
+          "value": 1054825.0370129591,
+          "error": 3114.661143708272
+        }
       },
       "status": "ok"
     },
@@ -1411,7 +1419,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -1479,8 +1487,16 @@
           "value": 0.0339688113822333,
           "error": 0.00044744700747371085
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.036163176259115304,
+          "error": 0.0004869614886310052
+        },
+        "N60_fit": {
+          "value": 856478.971262734,
+          "error": 2572.759205175628
+        }
       },
       "status": "ok"
     },
@@ -2153,7 +2169,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -2221,8 +2237,16 @@
           "value": 0.05423646693952975,
           "error": 0.0004147183796138507
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.057521684579705336,
+          "error": 0.0004652109183351
+        },
+        "N60_fit": {
+          "value": 1004177.8230601308,
+          "error": 2833.73074486076
+        }
       },
       "status": "ok"
     }
@@ -2897,7 +2921,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -2965,8 +2989,16 @@
           "value": 0.04709837414689199,
           "error": 0.0004158263648454434
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.050617432281846446,
+          "error": 0.0004623859154299786
+        },
+        "N60_fit": {
+          "value": 1010798.0135205234,
+          "error": 2572.9092097353714
+        }
       },
       "status": "ok"
     },
@@ -3639,7 +3671,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -3707,8 +3739,16 @@
           "value": 0.03619672388186912,
           "error": 0.0005498151133197803
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.0388323463653091,
+          "error": 0.0006014422303718232
+        },
+        "N60_fit": {
+          "value": 722902.493089579,
+          "error": 2349.3710376650733
+        }
       },
       "status": "ok"
     },
@@ -4381,7 +4421,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -4449,8 +4489,16 @@
           "value": 0.04038777042420274,
           "error": 0.0004268830037878099
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.04355354592396268,
+          "error": 0.00047258103318966225
+        },
+        "N60_fit": {
+          "value": 961666.8198066482,
+          "error": 2553.9480424191406
+        }
       },
       "status": "ok"
     }
@@ -5125,7 +5173,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -5193,8 +5241,16 @@
           "value": 0.0024319306655121407,
           "error": 0.00021552219926656224
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.0026657693512739645,
+          "error": 0.00023630433212090348
+        },
+        "N60_fit": {
+          "value": 1577405.7864347645,
+          "error": 3353.9294477995663
+        }
       },
       "status": "ok"
     },
@@ -5867,7 +5923,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -5935,8 +5991,16 @@
           "value": 0.02603853769585499,
           "error": 0.0004167833488625088
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.028123751908708947,
+          "error": 0.00045473027915816076
+        },
+        "N60_fit": {
+          "value": 897710.9484521474,
+          "error": 2259.3721579485214
+        }
       },
       "status": "ok"
     },
@@ -6609,7 +6673,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -6677,8 +6741,16 @@
           "value": 0.015925268443042314,
           "error": 0.0002255733211417554
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.017764002371803055,
+          "error": 0.00025416035496125653
+        },
+        "N60_fit": {
+          "value": 1611630.0482735268,
+          "error": 3478.094649324726
+        }
       },
       "status": "ok"
     }
@@ -7353,7 +7425,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -7421,8 +7493,16 @@
           "value": 0.04954552179425161,
           "error": 0.000512913569795436
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05334982843219515,
+          "error": 0.0005640618021272153
+        },
+        "N60_fit": {
+          "value": 716853.2893897893,
+          "error": 1753.2158618581902
+        }
       },
       "status": "ok"
     },
@@ -8095,7 +8175,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -8163,8 +8243,16 @@
           "value": -0.02235886844411065,
           "error": 0.0010459680176274995
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.023535943544286765,
+          "error": 0.0011038261178494086
+        },
+        "N60_fit": {
+          "value": 303578.2264924073,
+          "error": 1160.0018599123164
+        }
       },
       "status": "ok"
     }
@@ -8839,7 +8927,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -8907,8 +8995,16 @@
           "value": 0.04808834454565055,
           "error": 0.0003532946186202822
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05209854856600493,
+          "error": 0.0004080664584757387
+        },
+        "N60_fit": {
+          "value": 1075461.822684258,
+          "error": 3098.9291650305026
+        }
       },
       "status": "ok"
     },
@@ -9581,7 +9677,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -9649,8 +9745,16 @@
           "value": 0.023634185111562005,
           "error": 0.0002626967428792427
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.024656604426141877,
+          "error": 0.00027866045185493624
+        },
+        "N60_fit": {
+          "value": 1395974.8635747507,
+          "error": 3091.217093864076
+        }
       },
       "status": "ok"
     },
@@ -10323,7 +10427,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -10391,8 +10495,16 @@
           "value": 0.06292984552123644,
           "error": 0.00037191105632142766
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06831804114547267,
+          "error": 0.0004448143614993511
+        },
+        "N60_fit": {
+          "value": 1078485.2546212482,
+          "error": 3124.2162375057696
+        }
       },
       "status": "ok"
     }
@@ -11067,7 +11179,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -11135,8 +11247,16 @@
           "value": 0.07914657778197456,
           "error": 0.00043835989241635076
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.08355555324709421,
+          "error": 0.0005027787711837903
+        },
+        "N60_fit": {
+          "value": 926892.3128420954,
+          "error": 2386.8244661815615
+        }
       },
       "status": "ok"
     },
@@ -11809,7 +11929,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -11877,8 +11997,16 @@
           "value": 0.04037904315506238,
           "error": 0.00028427699575502545
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.042435961769754685,
+          "error": 0.0003111833979534019
+        },
+        "N60_fit": {
+          "value": 1338746.6109108152,
+          "error": 2981.776515145073
+        }
       },
       "status": "ok"
     },
@@ -12551,7 +12679,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -12619,8 +12747,16 @@
           "value": 0.068783493755443,
           "error": 0.0004249855250667546
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.0723846371824251,
+          "error": 0.00047556136704815695
+        },
+        "N60_fit": {
+          "value": 932269.6448685735,
+          "error": 2299.14280144994
+        }
       },
       "status": "ok"
     }
@@ -13295,7 +13431,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -13363,8 +13499,16 @@
           "value": 0.05263755819220342,
           "error": 0.00033128112752851455
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.055535362279073394,
+          "error": 0.0003640701911423307
+        },
+        "N60_fit": {
+          "value": 1158018.9155303917,
+          "error": 2385.150348795183
+        }
       },
       "status": "ok"
     },
@@ -14037,7 +14181,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -14105,8 +14249,16 @@
           "value": 0.024788767344603668,
           "error": 0.00023329437916023621
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.025625145384834038,
+          "error": 0.00024399783567611178
+        },
+        "N60_fit": {
+          "value": 1531269.3610403151,
+          "error": 2540.378735883159
+        }
       },
       "status": "ok"
     },
@@ -14779,7 +14931,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -14847,8 +14999,16 @@
           "value": 0.05902155713327101,
           "error": 0.0003413946530105403
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.062424463890949175,
+          "error": 0.0003831431427207316
+        },
+        "N60_fit": {
+          "value": 1152288.6303942958,
+          "error": 2599.9641068049586
+        }
       },
       "status": "ok"
     }
@@ -15523,7 +15683,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -15591,8 +15751,16 @@
           "value": 0.03275863051443595,
           "error": 0.00032695614544610274
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.03493862560188122,
+          "error": 0.0003603924546960701
+        },
+        "N60_fit": {
+          "value": 1069504.0047021206,
+          "error": 2974.156374252391
+        }
       },
       "status": "ok"
     },
@@ -16265,7 +16433,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -16333,8 +16501,16 @@
           "value": 0.025667449556479715,
           "error": 0.00024367428306720627
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.026930511100975614,
+          "error": 0.00026173545657073887
+        },
+        "N60_fit": {
+          "value": 1476355.1961908233,
+          "error": 3307.7557686758337
+        }
       },
       "status": "ok"
     },
@@ -17007,7 +17183,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -17075,8 +17251,16 @@
           "value": 0.032221374081833704,
           "error": 0.0003161200643077922
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.03439552418036714,
+          "error": 0.00034980352615841023
+        },
+        "N60_fit": {
+          "value": 1111394.6047032438,
+          "error": 3159.6569154160215
+        }
       },
       "status": "ok"
     }
@@ -17751,7 +17935,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -17819,8 +18003,16 @@
           "value": 0.044787037852214655,
           "error": 0.0004502428380776783
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.051272846408849417,
+          "error": 0.0006516218985707704
+        },
+        "N60_fit": {
+          "value": 904864.9187534179,
+          "error": 7102.175016907812
+        }
       },
       "status": "ok"
     },
@@ -18493,7 +18685,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -18561,8 +18753,16 @@
           "value": 0.002015184725830775,
           "error": 0.0003507696552730056
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.0021142735006121145,
+          "error": 0.000368111003423944
+        },
+        "N60_fit": {
+          "value": 1126155.1541513735,
+          "error": 4556.024631201362
+        }
       },
       "status": "ok"
     },
@@ -19235,7 +19435,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -19303,8 +19503,16 @@
           "value": 0.05094797535343769,
           "error": 0.0004250682462829591
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05537726478585144,
+          "error": 0.0005092863580378787
+        },
+        "N60_fit": {
+          "value": 1039072.627052201,
+          "error": 4158.519706197362
+        }
       },
       "status": "ok"
     }
@@ -19979,7 +20187,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -20047,8 +20255,16 @@
           "value": 0.03659531623265909,
           "error": 0.00042983990291459964
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.03926630979624058,
+          "error": 0.00047793488158014093
+        },
+        "N60_fit": {
+          "value": 981171.9053795229,
+          "error": 3288.14339707736
+        }
       },
       "status": "ok"
     },
@@ -20721,7 +20937,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -20789,8 +21005,16 @@
           "value": -0.0010037100731752069,
           "error": 0.0003156596810854034
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.001067389346327901,
+          "error": 0.00033571849131031956
+        },
+        "N60_fit": {
+          "value": 1209493.0537215667,
+          "error": 5376.922235662051
+        }
       },
       "status": "ok"
     },
@@ -21463,7 +21687,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -21531,8 +21755,16 @@
           "value": 0.029947051628226588,
           "error": 0.00042271349203908956
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.032117106954827813,
+          "error": 0.0004673533206805824
+        },
+        "N60_fit": {
+          "value": 981065.948571174,
+          "error": 3610.3475635109035
+        }
       },
       "status": "ok"
     }
@@ -22207,7 +22439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -22275,8 +22507,16 @@
           "value": 0.06116655766447046,
           "error": 0.00047524133709502165
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06545350159476805,
+          "error": 0.0005571074223460355
+        },
+        "N60_fit": {
+          "value": 944487.2847710489,
+          "error": 3427.4672195700387
+        }
       },
       "status": "ok"
     },
@@ -22949,7 +23189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -23017,8 +23257,16 @@
           "value": 0.016336277818399157,
           "error": 0.000380525469516079
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.017269198413830397,
+          "error": 0.0004057703803005145
+        },
+        "N60_fit": {
+          "value": 1069939.6438228604,
+          "error": 3463.3079362590433
+        }
       },
       "status": "ok"
     },
@@ -23691,7 +23939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -23759,8 +24007,16 @@
           "value": 0.06576772323603329,
           "error": 0.0004932279042670036
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07096590844420705,
+          "error": 0.0005848673605908668
+        },
+        "N60_fit": {
+          "value": 909352.129984152,
+          "error": 3255.719265414927
+        }
       },
       "status": "ok"
     },
@@ -24433,7 +24689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -24501,8 +24757,16 @@
           "value": 0.06026867454013793,
           "error": 0.000436427505037416
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06469266392312346,
+          "error": 0.0005171837902755827
+        },
+        "N60_fit": {
+          "value": 1032883.7297441411,
+          "error": 3646.502260074263
+        }
       },
       "status": "ok"
     },
@@ -25175,7 +25439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -25243,8 +25507,16 @@
           "value": 0.05866914914124246,
           "error": 0.00044993769747813663
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06297767171685553,
+          "error": 0.0005279032225829099
+        },
+        "N60_fit": {
+          "value": 990700.3275781822,
+          "error": 3500.0296207107613
+        }
       },
       "status": "ok"
     },
@@ -25917,7 +26189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -25985,8 +26257,16 @@
           "value": 0.05945594235031174,
           "error": 0.0004514285219539132
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06414121721587683,
+          "error": 0.0005383192963673552
+        },
+        "N60_fit": {
+          "value": 985840.3495396714,
+          "error": 3665.090268777314
+        }
       },
       "status": "ok"
     },
@@ -26659,7 +26939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -26727,8 +27007,16 @@
           "value": 0.06064317654822073,
           "error": 0.0004443173364395513
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06515471479971617,
+          "error": 0.0005226026163638274
+        },
+        "N60_fit": {
+          "value": 1009919.2391873788,
+          "error": 3449.3779635718915
+        }
       },
       "status": "ok"
     },
@@ -27401,7 +27689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -27469,8 +27757,16 @@
           "value": 0.06147466016528294,
           "error": 0.00044021861566507657
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06635312013746192,
+          "error": 0.000532141330063222
+        },
+        "N60_fit": {
+          "value": 1018053.1052655319,
+          "error": 3814.155137241022
+        }
       },
       "status": "ok"
     },
@@ -28143,7 +28439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -28211,8 +28507,16 @@
           "value": 0.06102394564284279,
           "error": 0.00044177249642816545
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06598728278211748,
+          "error": 0.000536425486772459
+        },
+        "N60_fit": {
+          "value": 1012619.3591063911,
+          "error": 3879.613138031806
+        }
       },
       "status": "ok"
     },
@@ -28885,7 +29189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -28953,8 +29257,16 @@
           "value": 0.06047657151551648,
           "error": 0.00044307401774557894
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06501940652968079,
+          "error": 0.0005248329024281817
+        },
+        "N60_fit": {
+          "value": 1014773.9501418044,
+          "error": 3585.8436325556045
+        }
       },
       "status": "ok"
     },
@@ -29627,7 +29939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -29695,8 +30007,16 @@
           "value": 0.027452573165333345,
           "error": 0.0004013942138093817
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.02934373155260245,
+          "error": 0.0004379818005533829
+        },
+        "N60_fit": {
+          "value": 1025023.0086136549,
+          "error": 3241.325020459514
+        }
       },
       "status": "ok"
     },
@@ -30369,7 +30689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -30437,8 +30757,16 @@
           "value": -0.07432276937546789,
           "error": 0.00027042831127173237
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.08025895996723034,
+          "error": 0.00041927889530097467
+        },
+        "N60_fit": {
+          "value": 1018054.5578133743,
+          "error": 3949.457119192064
+        }
       },
       "status": "ok"
     },
@@ -31111,7 +31439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -31179,8 +31507,16 @@
           "value": -0.07455529818521624,
           "error": 0.00027277236577888424
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.07995712889768715,
+          "error": 0.0004002673164163541
+        },
+        "N60_fit": {
+          "value": 1010804.1786169969,
+          "error": 3600.3575663738043
+        }
       },
       "status": "ok"
     },
@@ -31853,7 +32189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -31921,8 +32257,16 @@
           "value": -0.07562292628976644,
           "error": 0.00027590942561254
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.08118641302535443,
+          "error": 0.00039995634529651147
+        },
+        "N60_fit": {
+          "value": 1002236.6670466013,
+          "error": 3468.8864365176873
+        }
       },
       "status": "ok"
     },
@@ -32595,7 +32939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -32663,8 +33007,16 @@
           "value": -0.07603702675835798,
           "error": 0.00027639946229688565
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.08189058616093928,
+          "error": 0.00038292432980527286
+        },
+        "N60_fit": {
+          "value": 1000371.3960356927,
+          "error": 3108.9741645263202
+        }
       },
       "status": "ok"
     },
@@ -33337,7 +33689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -33405,8 +33757,16 @@
           "value": null,
           "error": null
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -201764.68492571794,
+          "error": 811354.7909976166
+        },
+        "N60_fit": {
+          "value": 0.4078662231217378,
+          "error": 1.6401487207714225
+        }
       },
       "status": "ok"
     },
@@ -34079,7 +34439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -34147,8 +34507,16 @@
           "value": 0.015335632629655148,
           "error": 0.00043764726273568547
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.016236104897556995,
+          "error": 0.00046666858918870466
+        },
+        "N60_fit": {
+          "value": 915798.4685253727,
+          "error": 3283.3675114605476
+        }
       },
       "status": "ok"
     },
@@ -34821,7 +35189,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -34889,8 +35257,16 @@
           "value": 0.01490207624433067,
           "error": 0.000472837027386048
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.015802458894757346,
+          "error": 0.0005043954375438297
+        },
+        "N60_fit": {
+          "value": 839173.2000897338,
+          "error": 3057.7625790224743
+        }
       },
       "status": "ok"
     },
@@ -35563,7 +35939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -35631,8 +36007,16 @@
           "value": 0.013862060789843587,
           "error": 0.00041996818506324316
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.014723020346412194,
+          "error": 0.00044899070053180175
+        },
+        "N60_fit": {
+          "value": 945118.5743549489,
+          "error": 3436.188294759703
+        }
       },
       "status": "ok"
     },
@@ -36305,7 +36689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -36373,8 +36757,16 @@
           "value": 0.016648386859361566,
           "error": 0.00038496201686315636
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.017635454576932268,
+          "error": 0.0004119770235826654
+        },
+        "N60_fit": {
+          "value": 1051801.637382383,
+          "error": 3646.5459959743075
+        }
       },
       "status": "ok"
     },
@@ -37047,7 +37439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -37115,8 +37507,16 @@
           "value": 0.08212384903518227,
           "error": 0.0007010252907322978
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.08989788551978063,
+          "error": 0.0008650315935828398
+        },
+        "N60_fit": {
+          "value": 621171.451109524,
+          "error": 2876.655591182033
+        }
       },
       "status": "ok"
     },
@@ -37789,7 +38189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -37857,8 +38257,16 @@
           "value": 0.04959983771014246,
           "error": 0.0007266774939080303
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05272213541394618,
+          "error": 0.0007946409166032342
+        },
+        "N60_fit": {
+          "value": 575052.580134685,
+          "error": 2183.6969013480502
+        }
       },
       "status": "ok"
     },
@@ -38531,7 +38939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -38599,8 +39007,16 @@
           "value": 0.00810187454840836,
           "error": 0.0006226548642984472
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.00847514564345593,
+          "error": 0.0006518611291260843
+        },
+        "N60_fit": {
+          "value": 633735.4218977002,
+          "error": 2113.3311790166076
+        }
       },
       "status": "ok"
     },
@@ -39273,7 +39689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -39341,8 +39757,16 @@
           "value": 0.011194453168756321,
           "error": 0.0005009134147033413
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.011759484111188177,
+          "error": 0.0005275149667355404
+        },
+        "N60_fit": {
+          "value": 797143.8127189112,
+          "error": 2687.3817174890014
+        }
       },
       "status": "ok"
     },
@@ -40015,7 +40439,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -40083,8 +40507,16 @@
           "value": 0.006026271711383389,
           "error": 0.000571195676895524
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.006318678292777671,
+          "error": 0.0005992476601424156
+        },
+        "N60_fit": {
+          "value": 686694.2418890881,
+          "error": 2343.022456057059
+        }
       },
       "status": "ok"
     },
@@ -40757,7 +41189,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -40825,8 +41257,16 @@
           "value": 0.007597736329315953,
           "error": 0.0006097763116751404
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.008015184306312054,
+          "error": 0.0006439133902591889
+        },
+        "N60_fit": {
+          "value": 642031.3998203963,
+          "error": 2432.0519945025376
+        }
       },
       "status": "ok"
     },
@@ -41499,7 +41939,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -41567,8 +42007,16 @@
           "value": 0.02953405371195576,
           "error": 0.0005643769740990108
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.031353833156336074,
+          "error": 0.0006091967766175627
+        },
+        "N60_fit": {
+          "value": 726322.6759691412,
+          "error": 2697.589729393077
+        }
       },
       "status": "ok"
     },
@@ -42241,7 +42689,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -42309,8 +42757,16 @@
           "value": 0.1170176836486092,
           "error": 0.0008189338571456729
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.12835902090911855,
+          "error": 0.001166010029498573
+        },
+        "N60_fit": {
+          "value": 556049.7384171746,
+          "error": 3313.198302763848
+        }
       },
       "status": "ok"
     }
@@ -42986,7 +43442,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -43054,8 +43510,16 @@
           "value": 0.05410158607490328,
           "error": 0.0004457997478176933
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05808625091680266,
+          "error": 0.0005026096542494786
+        },
+        "N60_fit": {
+          "value": 966097.8134115897,
+          "error": 2735.7008986817955
+        }
       },
       "status": "ok"
     },
@@ -43728,7 +44192,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -43796,8 +44260,16 @@
           "value": 0.004952371463198764,
           "error": 0.0004939809484294009
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.005228250369273505,
+          "error": 0.0005223034723092402
+        },
+        "N60_fit": {
+          "value": 771959.9703410579,
+          "error": 4370.483132518512
+        }
       },
       "status": "ok"
     },
@@ -44470,7 +44942,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -44538,8 +45010,16 @@
           "value": 0.04756131895667112,
           "error": 0.0004410969463492819
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.05144336590459434,
+          "error": 0.0004964712669187382
+        },
+        "N60_fit": {
+          "value": 957557.8723086751,
+          "error": 2738.956488496176
+        }
       },
       "status": "ok"
     }
@@ -45214,7 +45694,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -45282,8 +45762,16 @@
           "value": 0.07556480186575228,
           "error": 0.0004875586589335269
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07977900507252948,
+          "error": 0.0005465340380457249
+        },
+        "N60_fit": {
+          "value": 929229.4374015253,
+          "error": 2357.3838312505486
+        }
       },
       "status": "ok"
     },
@@ -45956,7 +46444,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -46024,8 +46512,16 @@
           "value": -0.004460479504336608,
           "error": 0.00042718588160759537
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": true
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": true,
+        "ratio_fit": {
+          "value": -0.004545261836654741,
+          "error": 0.00043534685478632254
+        },
+        "N60_fit": {
+          "value": 879377.2820229307,
+          "error": 1507.891966829563
+        }
       },
       "status": "ok"
     },
@@ -46698,7 +47194,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -46766,8 +47262,16 @@
           "value": 0.05366946329453021,
           "error": 0.0004884271546385929
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.055665974767220704,
+          "error": 0.0005200351771997245
+        },
+        "N60_fit": {
+          "value": 889681.7168315023,
+          "error": 2111.292529453529
+        }
       },
       "status": "ok"
     }
@@ -47442,7 +47946,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -47510,8 +48014,16 @@
           "value": 0.06032202893588699,
           "error": 0.0004097563241080145
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06545937485846372,
+          "error": 0.0004911629516013032
+        },
+        "N60_fit": {
+          "value": 1151966.3938594745,
+          "error": 3827.8993756836812
+        }
       },
       "status": "ok"
     },
@@ -48184,7 +48696,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -48252,8 +48764,16 @@
           "value": 0.02562785038442105,
           "error": 0.0003106922822929556
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.02725331410400161,
+          "error": 0.000339710158268744
+        },
+        "N60_fit": {
+          "value": 1427459.4220556782,
+          "error": 4308.988949595675
+        }
       },
       "status": "ok"
     },
@@ -48926,7 +49446,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -48994,8 +49514,16 @@
           "value": 0.03481351887059585,
           "error": 0.0004009095947362273
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.03735148765369893,
+          "error": 0.00044611900719057607
+        },
+        "N60_fit": {
+          "value": 1105980.0451056212,
+          "error": 3660.944275598402
+        }
       },
       "status": "ok"
     }
@@ -49670,7 +50198,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -49738,8 +50266,16 @@
           "value": 0.043600693721074814,
           "error": 0.0005310014255002746
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.04774560013503239,
+          "error": 0.0006307931305655922
+        },
+        "N60_fit": {
+          "value": 614108.9423334381,
+          "error": 3241.770515114381
+        }
       },
       "status": "ok"
     },
@@ -50412,7 +50948,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -50480,8 +51016,16 @@
           "value": 0.008241516338374453,
           "error": 0.00037015296174004053
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.0088487778563046,
+          "error": 0.000399517753178219
+        },
+        "N60_fit": {
+          "value": 814462.7559912285,
+          "error": 3864.1616403334733
+        }
       },
       "status": "ok"
     }
@@ -51156,7 +51700,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -51224,8 +51768,16 @@
           "value": 0.0715714830441812,
           "error": 0.0004305338187916283
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07630052719882457,
+          "error": 0.0005318941283807536
+        },
+        "N60_fit": {
+          "value": 1055340.0213103702,
+          "error": 3867.0107048191326
+        }
       },
       "status": "ok"
     },
@@ -51898,7 +52450,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -51966,8 +52518,16 @@
           "value": 0.07457640142928497,
           "error": 0.00044532851740728264
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07955160132933546,
+          "error": 0.0005336524149710883
+        },
+        "N60_fit": {
+          "value": 1024768.8121639098,
+          "error": 3303.261224159111
+        }
       },
       "status": "ok"
     },
@@ -52640,7 +53200,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -52708,8 +53268,16 @@
           "value": 0.07913798693551692,
           "error": 0.0004335935284975087
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.08455467021163587,
+          "error": 0.0005510604860517237
+        },
+        "N60_fit": {
+          "value": 1066919.1870088503,
+          "error": 3913.839537575074
+        }
       },
       "status": "ok"
     },
@@ -53382,7 +53950,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -53450,8 +54018,16 @@
           "value": 0.035038593938807254,
           "error": 0.00027131308140683876
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.03662695047777916,
+          "error": 0.000297172095572878
+        },
+        "N60_fit": {
+          "value": 1612801.4816804857,
+          "error": 4118.299389436801
+        }
       },
       "status": "ok"
     },
@@ -54124,7 +54700,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -54192,8 +54768,16 @@
           "value": 0.07394693117130019,
           "error": 0.0004185777254439199
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07828182610701771,
+          "error": 0.0004898549971172668
+        },
+        "N60_fit": {
+          "value": 1110206.599948093,
+          "error": 3158.1667253083433
+        }
       },
       "status": "ok"
     }
@@ -54868,7 +55452,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -54936,8 +55520,16 @@
           "value": 0.05891713449032438,
           "error": 0.0003927000119053949
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.06593909134339276,
+          "error": 0.00047786474096625547
+        },
+        "N60_fit": {
+          "value": 1107279.4379250428,
+          "error": 3322.9204302781195
+        }
       },
       "status": "ok"
     },
@@ -55610,7 +56202,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -55678,8 +56270,16 @@
           "value": 0.0389327897903151,
           "error": 0.0003852860340746243
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.04207855073685011,
+          "error": 0.0004401496654696753
+        },
+        "N60_fit": {
+          "value": 1094880.8643177324,
+          "error": 3857.537022759407
+        }
       },
       "status": "ok"
     },
@@ -56352,7 +56952,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -56420,8 +57020,16 @@
           "value": 0.04520190133820456,
           "error": 0.0003785335188043054
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.049569651348936324,
+          "error": 0.0004402204420486977
+        },
+        "N60_fit": {
+          "value": 1121694.3933819523,
+          "error": 3482.470072456465
+        }
       },
       "status": "ok"
     }
@@ -57096,7 +57704,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -57164,8 +57772,16 @@
           "value": 0.04877246070772264,
           "error": 0.0003777294419181429
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.052840257055571695,
+          "error": 0.00044024639448034833
+        },
+        "N60_fit": {
+          "value": 1239623.0383798482,
+          "error": 3968.727168377867
+        }
       },
       "status": "ok"
     },
@@ -57838,7 +58454,7 @@
         "check_fit": true
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -57906,8 +58522,16 @@
           "value": 0.03162510404563332,
           "error": 0.00026504395181201236
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.034242053330948895,
+          "error": 0.00030677697099455004
+        },
+        "N60_fit": {
+          "value": 1743148.970159785,
+          "error": 5674.503658405194
+        }
       },
       "status": "ok"
     },
@@ -58580,7 +59204,7 @@
         "check_fit": false
       },
       "DLF": {
-        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60_net_counting",
+        "definition": "[N(35\u201340 keV) \u2212 scale*N(80\u201385 keV)] / N60",
         "windows": {
           "slow_pulse": {
             "requested_range_keV": [
@@ -58648,8 +59272,16 @@
           "value": 0.0654655960937988,
           "error": 0.00039981058585541047
         },
-        "uncertainty_method": "Independent Poisson windows; delta method; fixed windows",
-        "check_counts": false
+        "uncertainty_method": "Independent Poisson windows; delta method; independent N60; fixed windows",
+        "check_counts": false,
+        "ratio_fit": {
+          "value": 0.07064810659055408,
+          "error": 0.00047376411929681494
+        },
+        "N60_fit": {
+          "value": 1231285.652199356,
+          "error": 3588.6558949085597
+        }
       },
       "status": "ok"
     }

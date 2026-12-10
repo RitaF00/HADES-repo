@@ -1,0 +1,166 @@
+{
+  "detector": "V06643A",
+  "run": "run0001",
+  "background_run": "run0002",
+  "background_available": true,
+  "card": "efb2",
+  "N60_fit": {
+    "value": 5487601.349363512,
+    "error": 3967.5754079470694
+  },
+  "N99_plus_N103_fit": {
+    "value": 11175.617942835084,
+    "error": 149.55537763228702
+  },
+  "OAm_fit": {
+    "value": 491.0333708107591,
+    "error": 6.580735123375198
+  },
+  "cov_N99_N103": 797.4216381722572,
+  "SP_net": {
+    "value": 382206.85294117645,
+    "error": 620.9493352839822,
+    "window_counts": 382206.85294117645,
+    "selected_energy_range": [
+      35.0,
+      40.0
+    ]
+  },
+  "N60_counting": {
+    "value": 6091486.038235291,
+    "error": 2627.4484147234703,
+    "window_counts": 6517410.058823529,
+    "sideband_counts": 473248.91176470596,
+    "sideband_scale": 0.9000000000000057,
+    "selected_energy_range": [
+      58.599999999999994,
+      60.400000000000006
+    ]
+  },
+  "SP_N60_counting": {
+    "value": 0.06274443551903833,
+    "error": 0.00010546868443271398
+  },
+  "SP_window_keV": [
+    35.0,
+    40.0
+  ],
+  "SP_sideband_keV": null,
+  "N60_nominal_window_keV": [
+    58.63021664434122,
+    60.36978335565878
+  ],
+  "N60_sidebands_keV": [
+    [
+      56.5,
+      57.5
+    ],
+    [
+      61.5,
+      62.5
+    ]
+  ],
+  "with_AoE": {
+    "SP_net": {
+      "value": 381337.7352941176,
+      "error": 620.0101970642643,
+      "window_counts": 381337.7352941176,
+      "selected_energy_range": [
+        35.0,
+        40.0
+      ]
+    },
+    "N60_counting": {
+      "value": 88366.02941176467,
+      "error": 317.77533752386825,
+      "window_counts": 94919.35294117648,
+      "sideband_counts": 7281.470588235294,
+      "sideband_scale": 0.9000000000000057,
+      "selected_energy_range": [
+        58.599999999999994,
+        60.400000000000006
+      ]
+    },
+    "SP_N60_counting": {
+      "value": 4.315433632501178,
+      "error": 0.017031268571533063
+    },
+    "SP_window_keV": [
+      35.0,
+      40.0
+    ],
+    "SP_sideband_keV": null,
+    "N60_nominal_window_keV": [
+      58.63021664434122,
+      60.36978335565878
+    ],
+    "N60_sidebands_keV": [
+      [
+        56.5,
+        57.5
+      ],
+      [
+        61.5,
+        62.5
+      ]
+    ]
+  },
+  "AoE_shift": 4.25268919698214,
+  "AoE_relative_shift_percent": 6777.794973853516,
+  "AoE_diagnostic": {
+    "included_in_DLF_uncertainty": false,
+    "prescription": "Full observed shift, symmetrized; diagnostic only pending A/E validation",
+    "status": "ok",
+    "shift": 4.25268919698214,
+    "relative_shift_percent": 6777.794973853516,
+    "with_AoE": {
+      "SP_net": {
+        "value": 381337.7352941176,
+        "error": 620.0101970642643,
+        "window_counts": 381337.7352941176,
+        "selected_energy_range": [
+          35.0,
+          40.0
+        ]
+      },
+      "N60_counting": {
+        "value": 88366.02941176467,
+        "error": 317.77533752386825,
+        "window_counts": 94919.35294117648,
+        "sideband_counts": 7281.470588235294,
+        "sideband_scale": 0.9000000000000057,
+        "selected_energy_range": [
+          58.599999999999994,
+          60.400000000000006
+        ]
+      },
+      "SP_N60_counting": {
+        "value": 4.315433632501178,
+        "error": 0.017031268571533063
+      },
+      "SP_window_keV": [
+        35.0,
+        40.0
+      ],
+      "SP_sideband_keV": null,
+      "N60_nominal_window_keV": [
+        58.63021664434122,
+        60.36978335565878
+      ],
+      "N60_sidebands_keV": [
+        [
+          56.5,
+          57.5
+        ],
+        [
+          61.5,
+          62.5
+        ]
+      ]
+    },
+    "error": null
+  },
+  "photopic_fit_selection": "QC source spectrum; external background not subtracted; fitted continuum removed",
+  "counting_selection": "QC source minus live-time-scaled compatible background in 35-40 keV",
+  "uncertainty_assumptions": "Poisson independent windows, exact live times and fixed calibration/resolution"
+}

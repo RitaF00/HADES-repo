@@ -1,0 +1,143 @@
+{
+  "detector": "V11925A",
+  "run": "run0001",
+  "background_run": "run0001",
+  "background_available": true,
+  "card": "efb2",
+  "FCCD": {
+    "correlated": {
+      "error_minus": 0.035528782199999887,
+      "error_plus": 0.0345742456
+    },
+    "uncorrelated": {
+      "error_minus": 0.005813438399999926,
+      "error_plus": 0.00583023270000016
+    },
+    "total": {
+      "error_minus": 0.03839769399999993,
+      "error_plus": 0.03745202930000002
+    },
+    "data_stat": {
+      "error_minus": 0.002735005899999976,
+      "error_plus": 0.0027408307000000853
+    },
+    "mc_stat": {
+      "error_minus": 0.0030827484000000016,
+      "error_plus": 0.003085083900000063
+    },
+    "fit_covariance_stat_error": 0.0005108996746675295,
+    "systematics_percent": {
+      "Gamma line probability": 1.81,
+      "Geant4": 2.0,
+      "Source thickness": 0.01,
+      "Source material": 0.01,
+      "Cryostat thickness": 0.37,
+      "Wrap thickness": 0.03,
+      "Wrap material": 0.01
+    },
+    "I6": {
+      "value": 853.3343504651166,
+      "stat_error": 0.37396650689075883,
+      "syst_error": 23.235465457687425
+    },
+    "mu6": {
+      "value": 0.7770209612581006,
+      "stat_error": 0.0005273861805077838,
+      "syst_error": 0.0,
+      "units": "mm^-1",
+      "systematic_assumption": "Only uniform observable normalization variations modeled; shape systematics not evaluated."
+    },
+    "I6_mu6_stat_covariance": [
+      [
+        0.13985094827607597,
+        0.00015576992269960836
+      ],
+      [
+        0.00015576992269960836,
+        2.781361833905887e-07
+      ]
+    ],
+    "chi_square": 676.5619059498183,
+    "ndof": 48,
+    "value_mm": 1.2102317226
+  },
+  "DLF": {
+    "status": "pending"
+  },
+  "generation": {
+    "gamma_59p9keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_59p9keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 29.871071999999995
+    },
+    "gamma_99keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_99keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.016881479999999997
+    },
+    "gamma_103keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_103keV.lh5",
+      "N_sim": 50000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 50000000,
+      "weight": 0.016216199999999997
+    },
+    "gamma_123p1keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_123p1keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.004157999999999999
+    },
+    "gamma_125p3keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_125p3keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.01696464
+    },
+    "gamma_208p1keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_208p1keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0032889779999999993
+    },
+    "gamma_335p4keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_335p4keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0020623679999999998
+    },
+    "gamma_662p4keV": {
+      "temporary_file_name": "V11925A_am_HS6_top_dlt_run0001_gamma_662p4keV.lh5",
+      "N_sim": 10000000,
+      "theta_max_deg": 90.0,
+      "angle_source": "generated in this execution",
+      "requested_primaries": 10000000,
+      "weight": 0.0015135119999999996
+    }
+  },
+  "fit_warnings": [
+    {
+      "FCCD_mm": 0.0,
+      "message": "Peak fit at bounds; inspect components."
+    },
+    {
+      "FCCD_mm": 0.04081632653061224,
+      "message": "Peak fit at bounds; inspect components."
+    }
+  ]
+}
